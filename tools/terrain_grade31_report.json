@@ -1,0 +1,62 @@
+{
+  "terrain_crc32": "10ab883f",
+  "sample_spacing_world_units_max": 1.0,
+  "grade_threshold_gameplay": 0.1,
+  "networks": {
+    "walk": {
+      "nodes": 50523,
+      "stored_edges": 73253,
+      "sampled_intervals": 668652,
+      "grade_p50_p95_p99_max_percent": [
+        0.5821,
+        2.7105,
+        5.4882,
+        7.2399
+      ],
+      "edges_above_10_percent": 0,
+      "worst": {
+        "a": [
+          379.7900085449219,
+          21.06999969482422
+        ],
+        "b": [
+          379.7300109863281,
+          16.8799991607666
+        ],
+        "grade_percent": 7.2399
+      }
+    },
+    "car": {
+      "nodes": 10838,
+      "stored_edges": 11144,
+      "sampled_intervals": 92017,
+      "grade_p50_p95_p99_max_percent": [
+        0.5271,
+        2.316,
+        4.3442,
+        7.2383
+      ],
+      "edges_above_10_percent": 0,
+      "worst": {
+        "a": [
+          293.67999267578125,
+          36.2599983215332
+        ],
+        "b": [
+          293.5799865722656,
+          41.939998626708984
+        ],
+        "grade_percent": 7.2383
+      }
+    }
+  },
+  "bridge_tagged_atlas_edges": {
+    "count": 406,
+    "midpoint_deck_minus_ground_world_units_min_p50_max": [
+      0.0,
+      0.0262,
+      1.3113
+    ],
+    "note": "Computed surface difference, not engineering clearance. Rail geometry is not included in this road graph."
+  }
+}

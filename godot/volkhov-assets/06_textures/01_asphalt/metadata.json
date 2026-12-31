@@ -1,0 +1,51 @@
+{
+  "id": "asphalt_01",
+  "label_ru": "Дорожный асфальт",
+  "title": "Asphalt 01",
+  "source": "https://polyhaven.com/a/asphalt_01",
+  "license": "CC0",
+  "authors": {
+    "Dario Barresi": "Processing ",
+    "Charlotte Baglioni": "Photography"
+  },
+  "dimensions_m": [
+    2079.9994468688965,
+    2079.9996852874756
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+      "original_md5": "43c88946c38109d77a24456686a376f9",
+      "output_sha256": "99b6f6bdfbd09279f3f550ac9593336df541aa2319537566eeb3e737d8512010",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/asphalt_01/asphalt_01_nor_gl_1k.png",
+      "original_md5": "92073fccc4695561000d59383028851e",
+      "output_sha256": "1a98112f1465a75dd2230e05dd13e8785cb454428c74a469915b84df6c97acbf",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/asphalt_01/asphalt_01_arm_1k.png",
+      "original_md5": "4c63c95bb6f47ad9d38ed5c092f71aa2",
+      "output_sha256": "9738f8c9f2dba8e9c1a0a9476b2a6e5d24b79f41d26f9ad353600de488eaf03d",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "01_asphalt"
+}

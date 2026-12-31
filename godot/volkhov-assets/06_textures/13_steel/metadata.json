@@ -1,0 +1,50 @@
+{
+  "id": "rusty_metal",
+  "label_ru": "Ржавый металл",
+  "title": "Rusty Metal",
+  "source": "https://polyhaven.com/a/rusty_metal",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    1500,
+    1500
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal/rusty_metal_diff_1k.jpg",
+      "original_md5": "ba829f953270d3ad87d8e86d840f71d6",
+      "output_sha256": "b532f22a08a9c36b5adf785373e213cd635a2d3769cb61196bbf5404cce7cd43",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rusty_metal/rusty_metal_nor_gl_1k.png",
+      "original_md5": "6671379dccc22b1e143562072f7d41c0",
+      "output_sha256": "9a8b6a2267e0c3ff94de1c95aae72207d9f27bf8af6fdebcb8e97be48a28e33d",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rusty_metal/rusty_metal_arm_1k.png",
+      "original_md5": "103b563cdc2c596ce8f18e38de8fe781",
+      "output_sha256": "b1a02bfdd08fcc85507ddaac5eda2b481034dd8e9466e1d977978ad33e6fd1fb",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "13_steel"
+}

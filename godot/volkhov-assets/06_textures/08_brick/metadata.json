@@ -1,0 +1,50 @@
+{
+  "id": "red_brick",
+  "label_ru": "Красный кирпич",
+  "title": "Red Brick",
+  "source": "https://polyhaven.com/a/red_brick",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    1399.999976158142,
+    1399.999976158142
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+      "original_md5": "269e69449755abd1ede473e634b670e7",
+      "output_sha256": "6dea3a2b5a3185ff48d299d182c405a9f787129d79677792db6de4afd81c47f6",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/red_brick/red_brick_nor_gl_1k.png",
+      "original_md5": "f3f92057f5af1b90d747dd01717740ab",
+      "output_sha256": "845da495cc98c3653fed4519a4f43deab18882a43c49bb8e7e3da1daf23a611d",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/red_brick/red_brick_arm_1k.png",
+      "original_md5": "c2b50e1fa6c6f8ee77072faf4efd8a9e",
+      "output_sha256": "4d0af23f98dd7bb0f6c2d864c64e7f505565af945b73c9fe4c8226165a738b9e",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "08_brick"
+}

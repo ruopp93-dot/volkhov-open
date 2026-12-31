@@ -1,0 +1,50 @@
+{
+  "id": "concrete_tile_facade",
+  "label_ru": "Фасадная облицовка",
+  "title": "Concrete Tile Facade",
+  "source": "https://polyhaven.com/a/concrete_tile_facade",
+  "license": "CC0",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "dimensions_m": [
+    2089.9999141693115,
+    2089.9999141693115
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+      "original_md5": "73a90c8d921e477164100855aad21bc6",
+      "output_sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.png",
+      "original_md5": "1715f04229fa54b18166d203ffba91c5",
+      "output_sha256": "c53bd702ce5c6146920956e74cab83ff914e698344a572b3bdf1dd12afc51eaa",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_tile_facade/concrete_tile_facade_arm_1k.png",
+      "original_md5": "cb00438447459141a1944181fc4f5676",
+      "output_sha256": "4800bfd61ffe9f8f9b9205153414878ed28c02aa42c66f7ab1eff58a3a132bd7",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "11_facade_tile"
+}

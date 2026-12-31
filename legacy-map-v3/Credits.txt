@@ -1,0 +1,12 @@
+Великий Новгород • V2
+© OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright
+https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/novgorod_oblast-latest.osm.pbf
+Производные базы адресов, геометрии, координат и путей OSM — ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Contains modified Copernicus DEM data. GLO-30 N58 E031.
+© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018
+provided under COPERNICUS by the European Union and ESA, all rights reserved.
+City3D — https://github.com/ildargiv/city3d-skill (MIT, ildargiv).
+PBR — Poly Haven, CC0 https://polyhaven.com/license
+Сетка памятников и деталей построена процедурно по контурам и точкам, без сторонних сканов. Масштаб в метрах. Архитектурные детали, оттенки и размеры приблизительны.
+В Blender объекты Preview_* показывают только выборку деталей у Кремля и вокзала. В Godot эти детали загружаются отдельно. Для экспорта из Blender отключите Preview_*, чтобы не дублировать их в игре.

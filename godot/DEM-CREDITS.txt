@@ -1,0 +1,4 @@
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+Copernicus DEM GLO-30 Public (2021), N58 E031. Modified: clipping, building and vegetation filtering, reprojection, WBM and OSM shoreline fusion, bridge estimates, centimetre encoding.
+https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+© OpenStreetMap contributors (ODbL). https://www.openstreetmap.org/copyright

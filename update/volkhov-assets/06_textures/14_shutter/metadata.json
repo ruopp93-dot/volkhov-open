@@ -1,0 +1,52 @@
+{
+  "id": "painted_metal_shutter",
+  "label_ru": "Металлическая дверь/рольставня",
+  "title": "Painted Metal Shutter",
+  "source": "https://polyhaven.com/a/painted_metal_shutter",
+  "license": "CC0",
+  "authors": {
+    "Dario Barresi": "Baking",
+    "Rico Cilliers": "Processing ",
+    "Charlotte Baglioni": "Photography"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_diff_1k.jpg",
+      "original_md5": "b2b648a56ca737d51999525e857f499a",
+      "output_sha256": "278394aabcb5a5bd560d9904358682acc5af23666b22bd1f12558789da4aa4d2",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_metal_shutter/painted_metal_shutter_nor_gl_1k.png",
+      "original_md5": "1e67fb99512cdc4763e8b781041b8d85",
+      "output_sha256": "4df629c0cf76a1a1473dd52748d3fdd0416f430b1ac08dc59f931775d7c2aa06",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_metal_shutter/painted_metal_shutter_arm_1k.png",
+      "original_md5": "07c1c064c9b04857c36f31f6a2401d61",
+      "output_sha256": "3efdb295e2fb549d88cf5dd153871cb0b75e3bd3e9b89a5c795176aecf70dcb3",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "14_shutter"
+}

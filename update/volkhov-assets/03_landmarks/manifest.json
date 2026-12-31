@@ -1,0 +1,26 @@
+{
+  "category": "landmarks",
+  "generation_status": "blocked_usage_limit_429",
+  "generated_image_count": 0,
+  "pending_prompts": "prompts.md",
+  "pending_jobs": [
+    {
+      "id": "landmarks_01",
+      "output": "01_sofia_cathedral.png",
+      "status": "pending_quota_reset"
+    },
+    {
+      "id": "landmarks_02",
+      "output": "02_kremlin_tower.png",
+      "status": "pending_quota_reset"
+    },
+    {
+      "id": "landmarks_03",
+      "output": "03_yaroslav_court_and_belfry.png",
+      "status": "pending_quota_reset"
+    }
+  ],
+  "photo_reference_count": 13,
+  "photo_manifest": "photo_manifest.json",
+  "note": "Photographs from Wikimedia Commons, verified per-file open licenses. NOT generated. Keep them separate from later synthetic turnarounds; reference use or license-compliant reuse only."
+}

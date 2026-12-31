@@ -1,0 +1,50 @@
+{
+  "id": "rectangular_paving",
+  "label_ru": "Тротуарная плитка",
+  "title": "Rectangular Paving",
+  "source": "https://polyhaven.com/a/rectangular_paving",
+  "license": "CC0",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_paving/rectangular_paving_diff_1k.jpg",
+      "original_md5": "bed8a330f7a03e21be9c719a25bb6a89",
+      "output_sha256": "23f3da5644a95fbcc1916165c8b03ac74d0836ce4b6f5bf2a28b0266dcdf84c5",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rectangular_paving/rectangular_paving_nor_gl_1k.png",
+      "original_md5": "12b11b796cdc3e0d31d6d78ab5fd692a",
+      "output_sha256": "dd55ac9d8a6f01eb373cda8c3b2f7756953cc391c6db1a22b0609dfcd98a9110",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rectangular_paving/rectangular_paving_arm_1k.png",
+      "original_md5": "ff218b5b6e104361813531f61f75636a",
+      "output_sha256": "a705d3c76f5f9cffd7f17138d13ceb02f4533a28b255af0a6d9ad6e1a8018f81",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "03_paver"
+}

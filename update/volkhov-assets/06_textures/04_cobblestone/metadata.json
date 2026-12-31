@@ -1,0 +1,50 @@
+{
+  "id": "cobblestone_floor_01",
+  "label_ru": "Брусчатка центра",
+  "title": "Cobblestone Floor 01",
+  "source": "https://polyhaven.com/a/cobblestone_floor_01",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    1000,
+    1000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_01/cobblestone_floor_01_diff_1k.jpg",
+      "original_md5": "ef7a4b9314ccd7f11ea07a06b81e515a",
+      "output_sha256": "7630d6a59501cab4d2295b2be47bad892b8dae49895b4bee6bc26fd45c423e05",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cobblestone_floor_01/cobblestone_floor_01_nor_gl_1k.png",
+      "original_md5": "138856f743ccc0c13dad1c5e37dfce9c",
+      "output_sha256": "d14a5b1f57c68639fd6f39a76853af071c50c13521b9e548e4c1e67db3d796f2",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cobblestone_floor_01/cobblestone_floor_01_arm_1k.png",
+      "original_md5": "f5c1564ee458feeefdaedfd5e45d9401",
+      "output_sha256": "8d83ac32e852221fe068f61392df3c599723a33e41f9d273729d3670adb8b7d1",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "04_cobblestone"
+}

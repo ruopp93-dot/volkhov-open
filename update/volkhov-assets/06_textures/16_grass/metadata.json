@@ -1,0 +1,50 @@
+{
+  "id": "grass_ground",
+  "label_ru": "Трава",
+  "title": "Grass Ground",
+  "source": "https://polyhaven.com/a/grass_ground",
+  "license": "CC0",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "dimensions_m": [
+    2509.999990463257,
+    2509.999990463257
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+      "original_md5": "299047258586c762735b7284d3c662c3",
+      "output_sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grass_ground/grass_ground_nor_gl_1k.png",
+      "original_md5": "2e799a8262487811e672cb8a847bd64c",
+      "output_sha256": "839a54e2b2ba24adb4bf0a7b56ffd7cd71f5bc307b61538be1d775c95e56da19",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grass_ground/grass_ground_arm_1k.png",
+      "original_md5": "a081f1a80097fbb3f29e0b2ad3dcff75",
+      "output_sha256": "cd433189bf519f0353335fe513b3c5033b60b1360070634bde63956a29a62b52",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "16_grass"
+}
