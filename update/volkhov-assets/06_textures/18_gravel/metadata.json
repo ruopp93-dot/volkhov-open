@@ -1,0 +1,50 @@
+{
+  "id": "gravel",
+  "label_ru": "Гравий",
+  "title": "Gravel",
+  "source": "https://polyhaven.com/a/gravel",
+  "license": "CC0",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_diff_1k.jpg",
+      "original_md5": "a4cbe2105f51b692057d70459c56b4a3",
+      "output_sha256": "9f668e7926d2e8347eddc9090360da26848b55a12ba306e332cd08ac98c534cf",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/gravel/gravel_nor_gl_1k.png",
+      "original_md5": "4e7c0901a2c91d7ea91720ccc3d3aa0f",
+      "output_sha256": "751a0f68ff34e3d55222191e44f960c608130ce2e795e2542790d32dcd35ddb8",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/gravel/gravel_arm_1k.png",
+      "original_md5": "83f83c2f9ce18dd7ec7d502b99254343",
+      "output_sha256": "6b6989a323208ad81ff252fbf6ee1137e87dfee54bbb27b3146a1289b0d5d51c",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "18_gravel"
+}

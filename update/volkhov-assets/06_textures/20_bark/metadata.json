@@ -1,0 +1,50 @@
+{
+  "id": "bark_brown_01",
+  "label_ru": "Кора деревьев",
+  "title": "Bark Brown 01",
+  "source": "https://polyhaven.com/a/bark_brown_01",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    999.9990463256836,
+    999.998927116394
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_diff_1k.jpg",
+      "original_md5": "b6d5dcde10b7cd1b36d70cd33a34724a",
+      "output_sha256": "4213441aebcb72b9911f5a860e9ce74a61a8f6ce3b9c23d1f204173e7e7f6066",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bark_brown_01/bark_brown_01_nor_gl_1k.png",
+      "original_md5": "531b131bcb9f178357fa948bc06fae71",
+      "output_sha256": "b9aa54303134d7b53edded8646a556ae9a34aad580aa00f3779e99104f4b9f8b",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bark_brown_01/bark_brown_01_arm_1k.png",
+      "original_md5": "6eb9efed40129f5bf426053f2fb6b592",
+      "output_sha256": "f447cf8a7b63b375d0c8f7dc816855b47ea1db93b717eb5e38e14239c1e0869c",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "20_bark"
+}

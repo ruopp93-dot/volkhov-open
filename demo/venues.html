@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Через Волхов · Заведения</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a111b;color:#fff4dc;font:15px Arial;display:grid;grid-template-columns:350px 1fr;height:100dvh}aside{padding:22px;display:flex;flex-direction:column;min-height:0}main{position:relative;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;cursor:crosshair}small{color:#ff9960;font: bold 12px monospace;letter-spacing:1px}h1{margin:10px 0 16px}button,input,select{background:#152331;color:inherit;border:1px solid #354354;padding:10px;font:inherit;border-radius:6px;margin-bottom:8px;cursor:pointer}label{padding:6px 0}#list{overflow:auto;flex:1}#list button{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid #253342;border-radius:0;margin:0}#list button:hover,#list .chosen{background:#293847}span{display:block;color:#9eb1c5;font-size:12px;margin-top:6px}.hot{color:#ffc05f}article,nav,footer{position:absolute;background:#0b141fee;padding:12px;left:15px;bottom:32px;border-radius:6px;max-width:90%}nav{bottom:auto;top:15px;padding:4px}nav button{margin:0}footer{bottom:0;padding:5px;font-size:10px;color:#cad2da}a{color:#89e1ce}p{color:#adbac6;font-size:12px;line-height:1.45;margin:8px 0} @media(max-width:720px){body{grid-template-columns:1fr;grid-template-rows:45% 55%}main{grid-row:1}aside{padding:10px 16px}h1{display:none}small{margin-bottom:6px}aside>input,select{padding:6px;margin-bottom:4px}article{padding:8px}article p{margin:4px 0}}
+</style>
+<aside><small>ЧЕРЕЗ ВОЛХОВ / ВЕЛИКИЙ НОВГОРОД</small><h1>Заведения</h1><input type=search placeholder="Найти заведение" id="q"><select id="type"><option value="">Все категории</option></select><label><input id="live" type=checkbox> Только с заказами в Godot</label><p id="total"></p><div id="list"></div><p>Данные карты могут устареть. Наличие игровых заказов не означает, что заведение доставляет еду.</p></aside>
+<main><canvas></canvas><nav><button id="minus">−</button> <button id="plus">+</button> <button id="reset">Весь город</button></nav><article hidden></article><footer>© OpenStreetMap contributors · OpenFreeMap · OpenMapTiles</footer></main>
+<script>
+const data=__VENUES__,active=new Set(__IDS__),$=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('2d'),im=new Image
+let x=1000,y=800,z=1,selected=-1,rows=[],drag
+const scale=()=>Math.min(c.clientWidth/5500,c.clientHeight/9300)*z
+for(let k of new Set(data.map(r=>r[1])))$('#type').add(new Option(k,k))
+function draw(){
+ let w=c.width=c.clientWidth,h=c.height=c.clientHeight,s=scale()
+ if(im.naturalWidth)g.drawImage(im,w/2+(-6144-x)*s,h/2+(-4096-y)*s,16384*s,12288*s)
+ for(let i of [...rows,selected]){
+ if(i<0)continue
+ let r=data[i],a=w/2+(r[2]-x)*s,b=h/2+(r[3]-y)*s
+ g.beginPath();g.arc(a,b,i===selected?9:5,0,7);g.fillStyle=i===selected?'#ff6439':active.has(i)?'#ffc263':'#91bdce';g.fill();g.strokeStyle=i===selected?'white':'#0a111b';g.lineWidth=2;g.stroke()
+ }}
+function choose(i){
+ selected=i;let el=$('article');el.hidden=i<0
+ if(i>=0){let [name,k,a,b,lat,lon]=data[i];x=a;y=b;z=Math.max(z,9)
+ el.innerHTML='<b></b><p></p><a target="_blank" rel="noopener">Открыть в OpenStreetMap ↗</a>'
+ el.firstChild.textContent=name;el.children[1].textContent=k+' · '+(active.has(i)?'Есть заказ в Godot':'Вне игровой зоны')
+ el.lastChild.href='https://www.openstreetmap.org/?mlat='+lat+'&mlon='+lon+'#map=18/'+lat+'/'+lon}
+ for(let btn of $('#list').children)btn.classList.toggle('chosen',+btn.value===selected)
+ draw()}
+function reset(){x=1000;y=800;z=1;choose(-1)}
+function filter(){
+ rows=[];$('#list').replaceChildren()
+ data.forEach(([n,k],i)=>{
+ if(!n.toLowerCase().includes($('#q').value.trim().toLowerCase())||($('#type').value&&$('#type').value!==k)||($('#live').checked&&!active.has(i)))return
+ rows.push(i);let btn=document.createElement('button');btn.textContent=n;btn.value=i
+ let sub=document.createElement('span');sub.textContent=k+(active.has(i)?'  ·  есть заказ':'');if(active.has(i))sub.className='hot';btn.append(sub);btn.onclick=()=>choose(i);$('#list').append(btn)})
+ $('#total').textContent='На карте '+rows.length+'   /   с заказами '+rows.filter(i=>active.has(i)).length
+ reset()}
+$('#q').oninput=$('#type').onchange=$('#live').onchange=filter
+$('#plus').onclick=()=>{z=Math.min(80,z*1.6);draw()};$('#minus').onclick=()=>{z=Math.max(1,z/1.6);draw()};$('#reset').onclick=reset
+c.onwheel=e=>{e.preventDefault();$(e.deltaY<0?'#plus':'#minus').click()}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag=[e.offsetX,e.offsetY,x,y]}
+c.onpointermove=e=>{if(!drag)return;x=drag[2]+(drag[0]-e.offsetX)/scale();y=drag[3]+(drag[1]-e.offsetY)/scale();draw()}
+c.onpointerup=e=>{if(!drag)return;let d=Math.hypot(drag[0]-e.offsetX,drag[1]-e.offsetY);drag=null;if(d>5)return;let best=15,id=-1;for(let i of rows){let r=data[i],dist=Math.hypot(c.width/2+(r[2]-x)*scale()-e.offsetX,c.height/2+(r[3]-y)*scale()-e.offsetY);if(dist<best){best=dist;id=i}}choose(id)}
+c.onpointercancel=()=>drag=null;onresize=draw;im.onload=draw;im.src="data:image/png;base64,__CITY__";filter()
+</script></html>

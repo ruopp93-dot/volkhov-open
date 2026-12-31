@@ -1,0 +1,71 @@
+{
+  "category": "people",
+  "asset_type": "photoreal modeling references, not 3D meshes, UV layouts or rigged characters",
+  "generation_status": "complete: 4 original generated photoreal reference sheets, 7 distinct fictional adult subjects, 21 views",
+  "existing_assets": [
+    {
+      "file": "00_courier_existing_portrait_reference.jpg",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "b8fe196e6f0b50d6d400c66f813c514ecab799377624aacfc68a923a1bbccd6d",
+      "provenance": "previously generated original fictional courier from existing series; reference still not a turnaround",
+      "status": "existing visual reference"
+    }
+  ],
+  "planned_assets": [
+    {
+      "file": "01_pedestrians_adults.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "generated_and_visually_accepted_as_reference",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "path": "generated/01_pedestrians_adults.png",
+      "bytes": 1892903,
+      "sha256": "7e07e56c3caeea8911ced7c220d711bbbd2520529b9e6320c0e33b8c6c93d274"
+    },
+    {
+      "file": "02_pedestrians_seniors.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "generated_and_visually_accepted_as_reference",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "path": "generated/02_pedestrians_seniors.png",
+      "bytes": 1877625,
+      "sha256": "96cd6c335bf4d4c7d47e8616e56ea8966320f61a51ad6e45af3308b440240ae7"
+    },
+    {
+      "file": "03_pedestrians_young_workers.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "generated_and_visually_accepted_as_reference",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "path": "generated/03_pedestrians_young_workers.png",
+      "bytes": 1826571,
+      "sha256": "82ea7daef8681f185bc651a42cc5897eee837748970d6cc895d7c64421628e60"
+    },
+    {
+      "file": "04_courier_turnaround.png",
+      "subjects": 1,
+      "views_per_subject": 3,
+      "status": "generated_and_visually_accepted_as_reference",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB",
+      "path": "generated/04_courier_turnaround.png",
+      "bytes": 1937507,
+      "sha256": "459e40cbb85e9439bb2c370adcc291ddf27dad0703a1fcc67a66278ce2ba4941",
+      "reference_input": "00_courier_existing_portrait_reference.jpg",
+      "identity_QA": "Original fictional courier likeness, orange jacket, graphite beanie, yellow bag and gloves recognizable; exact real-world identity and calibrated geometry not implied."
+    }
+  ],
+  "prompts_file": "prompts.md",
+  "previous_generation_block": "HTTP 429 usage_limit_reached; returned reset timestamp 1798712032",
+  "generation_method": "OpenAI built-in ImageGen, included quota; no paid credit purchase or external API calls",
+  "visual_QA": "All sheets are 1536x1024 RGB PNG. Each row has front, right profile, and back, with complete heads and shoes, no obvious clipping or overlapping bodies. Clothing and proportions visually consistent. Photographic orthographic-style references only; validate anatomy, view scale and small garment differences before 3D modeling; not calibrated orthographic drawings, UV maps, rigged models or ready-to-use 3D assets."
+}

@@ -1,0 +1,11 @@
+[gd_resource type="ORMMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://volkhov-assets/06_textures/18_gravel/albedo.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://volkhov-assets/06_textures/18_gravel/normal.webp" id="2"]
+[ext_resource type="Texture2D" path="res://volkhov-assets/06_textures/18_gravel/orm.webp" id="3"]
+
+[resource]
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_texture = ExtResource("2")
+orm_texture = ExtResource("3")

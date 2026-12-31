@@ -1,0 +1,73 @@
+{
+  "category": "shops",
+  "project": "Через Волхов",
+  "status": "partial_generated",
+  "provider": "built-in ImageGen",
+  "items": [
+    {
+      "id": "S01",
+      "file": "s01_branded_groceries.png",
+      "status": "generated_verified_reference_only",
+      "views": [
+        "Magnit front",
+        "Pyaterochka front",
+        "Magnit side",
+        "Pyaterochka side"
+      ],
+      "commercialUsage": "Trademark clearance required or replace",
+      "path": "generated/s01_branded_groceries.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "5da157dff9608eecbdf188f92f7a13b42cf76f7d501f09445dbbf9c24306fac4",
+      "notes": "AI-generated fictional elevations with readable recognizable Магнит and Пятёрочка trademarks; conceptual reference only. Not actual addresses or surveyed buildings. Use S02/S03 as unbranded alternative before commercial release."
+    },
+    {
+      "id": "S02",
+      "file": "s02_generic_shops.png",
+      "status": "generated_verified",
+      "views": [
+        "Products shop",
+        "Bakery",
+        "Pharmacy",
+        "Parcel point"
+      ],
+      "commercialUsage": "Generic signage",
+      "path": "generated/s02_generic_shops.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "33c3dade2a0197dff35caf167710e0a14a7b4a4f758a4791b059bf7193cdd552",
+      "notes": "Four clean straight-on facades with legible Russian generic signage, full roof and ground baseline; modeling reference, not measured UV."
+    },
+    {
+      "id": "S03",
+      "file": "s03_generic_supermarkets.png",
+      "status": "generated_verified",
+      "views": [
+        "Neighborhood grocery A front",
+        "Neighborhood grocery B front",
+        "A service elevation",
+        "B service elevation"
+      ],
+      "commercialUsage": "Generic signage",
+      "path": "generated/s03_generic_supermarkets.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "bb9aac9d0c09ed6ba5bd8186bc5491ccfa6b145941686887e5b18a5bf56c5668",
+      "notes": "Two neutral mini-groceries and matching delivery-side elevations, legible neutral labels, architectural modeling reference (not exact survey; rear widths approximate)."
+    },
+    {
+      "id": "S04",
+      "file": "s04_shop_components.png",
+      "status": "pending",
+      "views": [
+        "Sliding doors",
+        "Service door",
+        "Brick/window",
+        "Café window",
+        "Pharmacy fascia",
+        "Parcel entrance ramp"
+      ],
+      "commercialUsage": "Generic signage"
+    }
+  ]
+}

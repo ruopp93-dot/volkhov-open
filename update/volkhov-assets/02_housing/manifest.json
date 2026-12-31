@@ -1,0 +1,144 @@
+{
+  "status": "Four original generated reference sheets and one original single-front reference verified, one precisely five storeys; model produced four and eight storeys instead of some target counts. Three attempts at nine storeys all yielded eight. Exact nine-storey variants and low-rise HOUSING-04 remain pending. Existing licensed photos preserved.",
+  "generated_turnaround_count": 4,
+  "references": [
+    {
+      "path": "references_open_license/01_novgorod_5_storey_PD.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1080,
+        720
+      ],
+      "sha256": "9ba8c878baa9a59cec2b4535f0aca4936e9e94649f7207ff8abce93e21424f83"
+    },
+    {
+      "path": "references_open_license/02_novgorod_MJK_CC_BY_SA_3.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "055e3c00d075ba4e83b9c2ea150d596ff443071b69977a3c9a81173210319c1a"
+    },
+    {
+      "path": "references_open_license/03_panel_9_storey_yakutsk_CC0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "685839384abeec643565ac24ca458ce68f901a8f806e8302989f869903dd17d3"
+    },
+    {
+      "path": "references_open_license/04_novgorod_herman_street_CC_BY_SA_4.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1920,
+        886
+      ],
+      "sha256": "1623594f82d0bbbc26d6d9dd992fd6109a9872efbdb0a83445a6f7b60df6988f"
+    },
+    {
+      "path": "references_open_license/05_novgorod_popova_16_9_storey_CC_BY_3.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "3e1268f68a2aa3c600f99e5aa412d7376375ba06f005d629799ebf49abb11d83"
+    }
+  ],
+  "planned_turnaround_count": 4,
+  "prompts": "prompts.md",
+  "licenses": "references_open_license/LICENSES.md",
+  "generated": [
+    {
+      "path": "generated/HOUSING-01_four_storey_silicate_brick_actual.png",
+      "type": "original_AI_generated_architecture_elevation_reference",
+      "model": "OpenAI built-in ImageGen, included plan quota",
+      "prompt_id": "HOUSING-01",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2949806,
+      "sha256": "339d3381c82ad4f93769a485f2fda279df765babd23f67f7404d96d9ff15ef49",
+      "observed_residential_storeys": 4,
+      "matches_requested_floor_count": false,
+      "qa_visual": "Four window rows on front, rear and ends, not five. Four entrances; intact elevations. Alternative four-storey slab, not five-storey.",
+      "not_actual_building_survey": true,
+      "not_3d_mesh_or_uv_layout": true
+    },
+    {
+      "path": "generated/HOUSING-02_five_storey_panel.png",
+      "type": "original_AI_generated_architecture_elevation_reference",
+      "model": "OpenAI built-in ImageGen, included plan quota",
+      "prompt_id": "HOUSING-02",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2267984,
+      "sha256": "b6d266c9c77410c393ea865336d83fb9af954e833727082c17745780cf709d4b",
+      "observed_residential_storeys": 5,
+      "matches_requested_floor_count": true,
+      "qa_visual": "Five residential rows on front and rear and five coherent panel bands on blank ends. All four views fully contained; geometry/material reference only.",
+      "not_actual_building_survey": true,
+      "not_3d_mesh_or_uv_layout": true
+    },
+    {
+      "path": "generated/HOUSING-03_eight_storey_panel_actual.png",
+      "type": "original_AI_generated_architecture_elevation_reference",
+      "model": "OpenAI built-in ImageGen, included plan quota",
+      "prompt_id": "HOUSING-03",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2087170,
+      "sha256": "90c7326a845ae9f5dd40a9c8441fa31663f72bac62bc781ac0a2fa711566497b",
+      "observed_residential_storeys": 8,
+      "matches_requested_floor_count": false,
+      "qa_visual": "Eight distinct window rows on front/rear and narrow ends, not nine. Intact elevations; use as an eight-storey visual reference only; derive ninth floor in geometry if needed.",
+      "not_actual_building_survey": true,
+      "not_3d_mesh_or_uv_layout": true
+    },
+    {
+      "path": "generated/HOUSING-03_v2_eight_storey_panel_actual.png",
+      "type": "original_AI_generated_architecture_elevation_reference",
+      "model": "OpenAI built-in ImageGen, included plan quota",
+      "prompt_id": "HOUSING-03 variant 2",
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "bytes": 2108187,
+      "sha256": "4bb92ddbcf7770ae35f2cf53858ae37745a027ea13cb04a95736ba50c988e47c",
+      "observed_residential_storeys": 8,
+      "matches_requested_floor_count": false,
+      "qa_visual": "Eight rows of full-size windows on all four views, not nine. Warm horizontal bands, full elevations. Use as an alternative eight-storey facade reference only.",
+      "not_actual_building_survey": true,
+      "not_3d_mesh_or_uv_layout": true
+    },
+    {
+      "path": "generated/HOUSING-03_v3_eight_storey_front_actual.png",
+      "type": "original_AI_generated_single_front_architecture_reference",
+      "model": "OpenAI built-in ImageGen, included plan quota",
+      "prompt_id": "HOUSING-03 variant 3 single front",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "bytes": 2929634,
+      "sha256": "3c0ebb9a8c968d2af7727e0068a6dc45e4412294bdd65f631e0806c4fc8e79ac",
+      "observed_residential_storeys": 8,
+      "matches_requested_floor_count": false,
+      "qa_visual": "Eight full horizontal apartment window rows, not nine. This is a FRONT FACADE ONLY, fully contained and sharp. Not a complete turnaround. Use as an eight-storey visual reference and derive the ninth floor in the geometry if needed.",
+      "not_actual_building_survey": true,
+      "not_3d_mesh_or_uv_layout": true
+    }
+  ],
+  "generation_prompt_notes": "generated/GENERATION_PROMPTS.md",
+  "generated_single_front_count": 1,
+  "generated_total_reference_images": 5
+}

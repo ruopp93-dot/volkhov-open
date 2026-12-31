@@ -1,0 +1,50 @@
+{
+  "id": "concrete",
+  "label_ru": "Бетон",
+  "title": "Concrete",
+  "source": "https://polyhaven.com/a/concrete",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    4000,
+    4000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete/concrete_diff_1k.jpg",
+      "original_md5": "795b1fbb460fb38d29c5859ff2c4b5d4",
+      "output_sha256": "046c0e2aebe31e6043a6bc074e779f6a345f1d823d0ca1c69446c5cabadefa8a",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete/concrete_nor_gl_1k.png",
+      "original_md5": "9f69088e4432862c751bf8584681a6a1",
+      "output_sha256": "f7535c51a712b66c506a2968ceeddf8f42e13e40f87cfd1bafa40f1f56b89d3d",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete/concrete_arm_1k.png",
+      "original_md5": "15ee6752847ff0712df20eeb412f9330",
+      "output_sha256": "8e519b87aebfa95098e13e6466fbb038e619964e494df43cdd561d0a4cadaf48",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "05_concrete"
+}

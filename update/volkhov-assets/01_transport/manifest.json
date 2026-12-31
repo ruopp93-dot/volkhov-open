@@ -1,0 +1,125 @@
+{
+  "category": "transport",
+  "status": "generated_and_visually_checked",
+  "assets": [
+    {
+      "file": "generated/transport_01_bicycle_ebike.png",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2458552,
+      "sha256": "85f8bf8d3c46c7200057a0e8b01f221daa977df8c14f009d53d9ed9d614522bd",
+      "variants": [
+        "Городской велосипед с курьерской сумкой",
+        "Электровелосипед с курьерской сумкой"
+      ],
+      "variant_count": 2,
+      "views_per_variant": 4,
+      "view_order": [
+        "side",
+        "front",
+        "rear",
+        "front-three-quarter"
+      ],
+      "source": "Generated with built-in OpenAI ImageGen, included quota, 2026-12-31",
+      "prompt_ref": "prompts.md :: transport_01_bicycle_ebike.png",
+      "quality": "Visually checked; complete visible silhouettes and distinct front/rear/side/three-quarter views. Approximate generated design; fine mechanical details and dimensions may differ across views. No recognizable brand; small generic headlamp/emblem details on motor scooter. Reference artwork only, not a 3D model/UV/PBR texture."
+    },
+    {
+      "file": "generated/transport_02_scooters.png",
+      "format": "PNG",
+      "width": 1752,
+      "height": 897,
+      "bytes": 1243436,
+      "sha256": "477f2972cd62cd92e8718ac0c3c17e1837ac4333ec56805f2be6e78706f03058",
+      "variants": [
+        "Механический самокат",
+        "Электросамокат"
+      ],
+      "variant_count": 2,
+      "views_per_variant": 4,
+      "view_order": [
+        "side",
+        "front",
+        "rear",
+        "front-three-quarter"
+      ],
+      "source": "Generated with built-in OpenAI ImageGen, included quota, 2026-12-31",
+      "prompt_ref": "prompts.md :: transport_02_scooters.png",
+      "quality": "Visually checked; complete visible silhouettes and distinct front/rear/side/three-quarter views. Approximate generated design; fine mechanical details and dimensions may differ across views. No recognizable brand; small generic headlamp/emblem details on motor scooter. Reference artwork only, not a 3D model/UV/PBR texture."
+    },
+    {
+      "file": "generated/transport_03_moped.png",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2289269,
+      "sha256": "d5ccc121fa34402f2a94dc7559e4c1b7e1939483e45de375fae134389de065ca",
+      "variants": [
+        "Мотороллер с курьерской сумкой",
+        "Мопед с курьерской сумкой"
+      ],
+      "variant_count": 2,
+      "views_per_variant": 4,
+      "view_order": [
+        "side",
+        "front",
+        "rear",
+        "front-three-quarter"
+      ],
+      "source": "Generated with built-in OpenAI ImageGen, included quota, 2026-12-31",
+      "prompt_ref": "prompts.md :: transport_03_moped.png",
+      "quality": "Visually checked; complete visible silhouettes and distinct front/rear/side/three-quarter views. Approximate generated design; fine mechanical details and dimensions may differ across views. No recognizable brand; small generic headlamp/emblem details on motor scooter. Reference artwork only, not a 3D model/UV/PBR texture."
+    },
+    {
+      "file": "generated/transport_04_cars_van.png",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "bytes": 1653962,
+      "sha256": "3f4bf800a86e0b25a29c944eb616442e95c699d70f368e1d93985792f28bc75d",
+      "variants": [
+        "Компактный хэтчбек",
+        "Компактный фургон"
+      ],
+      "variant_count": 2,
+      "views_per_variant": 4,
+      "view_order": [
+        "side",
+        "front",
+        "rear",
+        "front-three-quarter"
+      ],
+      "source": "Generated with built-in OpenAI ImageGen, included quota, 2026-12-31",
+      "prompt_ref": "prompts.md :: transport_04_cars_van.png",
+      "quality": "Visually checked; complete visible silhouettes and distinct front/rear/side/three-quarter views. Approximate generated design; fine mechanical details and dimensions may differ across views. No recognizable brand; small generic headlamp/emblem details on motor scooter. Reference artwork only, not a 3D model/UV/PBR texture."
+    }
+  ],
+  "planned": [
+    {
+      "filename": "transport_01_bicycle_ebike.png",
+      "views_per_sheet": 8,
+      "variants_per_sheet": 2,
+      "status": "generated"
+    },
+    {
+      "filename": "transport_02_scooters.png",
+      "views_per_sheet": 8,
+      "variants_per_sheet": 2,
+      "status": "generated"
+    },
+    {
+      "filename": "transport_03_moped.png",
+      "views_per_sheet": 8,
+      "variants_per_sheet": 2,
+      "status": "generated"
+    },
+    {
+      "filename": "transport_04_cars_van.png",
+      "views_per_sheet": 8,
+      "variants_per_sheet": 2,
+      "status": "generated"
+    }
+  ],
+  "note": "Four original photo-realistic modeling reference sheets, 8 transport variants and 32 displayed views. Generated fictional/unbranded designs (not exact production vehicles). Not native 3D models, UV unwraps, or textures. No paid generation requested. Prompts saved unchanged in prompts.md. AI-generated design reference; adapt/review details and intellectual property before commercial release."
+}

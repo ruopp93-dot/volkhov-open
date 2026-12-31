@@ -1,0 +1,50 @@
+{
+  "id": "grey_roof_01",
+  "label_ru": "Кровля",
+  "title": "Grey Roof 01",
+  "source": "https://polyhaven.com/a/grey_roof_01",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    8000,
+    8000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+      "original_md5": "f58db8b990cc7ad0405ad86d6427b923",
+      "output_sha256": "d988fc8e8dcf3d817d15d84e1cb1d9131095184c74c5f7b18b6491103489c2bd",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_roof_01/grey_roof_01_nor_gl_1k.png",
+      "original_md5": "8ae0e5848a46306cba062bd36a3aa955",
+      "output_sha256": "1eccd6cf472e463771795f6be9d9f279168958c1cdf11956eafa18617d020267",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_roof_01/grey_roof_01_arm_1k.png",
+      "original_md5": "a99ac0e99283fa8f6f25931f5d4ce16c",
+      "output_sha256": "1afdfc7a84adc5758fccdc857213ebea776eb2da51f919c8214264a4a06463db",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "21_roof"
+}

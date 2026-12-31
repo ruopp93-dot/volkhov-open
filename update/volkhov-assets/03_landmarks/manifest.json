@@ -1,0 +1,53 @@
+{
+  "category": "landmarks",
+  "generation_status": "completed",
+  "generated_image_count": 3,
+  "photo_reference_count": 13,
+  "photo_manifest": "photo_manifest.json",
+  "note": "3 original ImageGen sheets, generated from text descriptions without copied photos; 13 independent Wikimedia Commons photographs, verified per-file open licenses. Preserve attribution for separate photos. All illustrations are approximate architectural references, not survey-grade, UV maps, nor 3D meshes.",
+  "prompts": "prompts.md",
+  "generated_jobs": [
+    {
+      "id": "landmarks_01",
+      "output": "generated/01_sofia_cathedral.png",
+      "status": "generated_verified",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2229276,
+      "sha256": "9c47b5e218e4ce58d4debfd4db8e22fdd0964f2b5d99e2848400dd6dcc1db4b6",
+      "source_type": "original_imagegen_text_prompt",
+      "visual_quality_note": "Четыре изолированных фасада белокаменного храма с золотым центральным и серебряными боковыми куполами, узнаваемый художественный образ. Число видимых куполов и пристройки могут различаться между ракурсами; не использовать для измерений.",
+      "precision": "artistic_approximation_not_survey_not_uv_not_mesh"
+    },
+    {
+      "id": "landmarks_02",
+      "output": "generated/02_kremlin_tower.png",
+      "status": "generated_verified",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2332934,
+      "sha256": "06b08521e56918d4b3a534ef9d49e595db9f63fdb36f37b025af065a08263fb6",
+      "source_type": "original_imagegen_text_prompt",
+      "visual_quality_note": "Четыре ракурса прямоугольной кирпичной башни с воротами, шатровой кровлей, деревянной верхушкой и секциями укрепления. Модульная художественная аппроксимация Спасской башни, а не точные обмеры.",
+      "precision": "artistic_approximation_not_survey_not_uv_not_mesh"
+    },
+    {
+      "id": "landmarks_03",
+      "output": "generated/03_yaroslav_court_and_belfry.png",
+      "status": "generated_verified",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "bytes": 2183500,
+      "sha256": "fd32cfdc7d0101c338810ec1b3343fdda2a6eba0a22c6312299bd6972c6cb23c",
+      "source_type": "original_imagegen_text_prompt",
+      "visual_quality_note": "Две перспективы белой аркады по пять арок и два полных ракурса белой звонницы с пятью колоколами. Приблизительные реконструкции; фактические профили и звонницу сравнить с отдельными фото.",
+      "precision": "artistic_approximation_not_survey_not_uv_not_mesh"
+    }
+  ]
+}
