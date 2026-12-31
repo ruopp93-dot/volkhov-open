@@ -1,0 +1,50 @@
+{
+  "id": "brown_floor_tiles",
+  "label_ru": "Плитка магазина",
+  "title": "Brown Floor Tilles",
+  "source": "https://polyhaven.com/a/brown_floor_tiles",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    1700.0000476837158,
+    1700.0000476837158
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_floor_tiles/brown_floor_tiles_diff_1k.jpg",
+      "original_md5": "6bff33d5ac96c8ef912210bfdfb8411f",
+      "output_sha256": "64a5e4af8521883fb82a2e17971f785bfedcbb55bc14fa2d339bc806cbea61b6",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/brown_floor_tiles/brown_floor_tiles_nor_gl_1k.png",
+      "original_md5": "cdcaa4485c0fbcebb1bc24fb733b3f3b",
+      "output_sha256": "db0f01cb9812a37c61956e26c6a0bbe7b2c40aae50dec62f2617c834ee75dc46",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/brown_floor_tiles/brown_floor_tiles_arm_1k.png",
+      "original_md5": "9b954a59c5d48572bbfb88948705ed41",
+      "output_sha256": "51716257f67bb40fbf92bfb858342979210e2c7b7cabe9e86a379c1db4c3fcd3",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "07_tile"
+}

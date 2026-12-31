@@ -1,0 +1,50 @@
+{
+  "id": "park_dirt",
+  "label_ru": "Парковый грунт",
+  "title": "Park Dirt",
+  "source": "https://polyhaven.com/a/park_dirt",
+  "license": "CC0",
+  "authors": {
+    "Christopher Melani": "All"
+  },
+  "dimensions_m": [
+    3000,
+    3000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/park_dirt/park_dirt_diff_1k.jpg",
+      "original_md5": "886c84c87cc21d5379675dfa404c9cc9",
+      "output_sha256": "5c4b518f993c845b25a8d1a54b35b8657b85f93c21c54df7802f33b02771dcc1",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/park_dirt/park_dirt_nor_gl_1k.png",
+      "original_md5": "25937ae1333ea98d414fc570d543d6bf",
+      "output_sha256": "09b17d988ce086bcf64a4eb6cb11f0e1b1c9bacf77de715aeaa0bf2ab535dc1b",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/park_dirt/park_dirt_arm_1k.png",
+      "original_md5": "58a5a50ed21a09a06ec1dcadc3596d31",
+      "output_sha256": "98cb6c727a0d8d0d46e4ff4d87fbaf9b733ba8ff7c67853e3e5e48ec7dc90cdb",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "17_soil"
+}

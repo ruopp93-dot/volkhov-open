@@ -1,0 +1,50 @@
+{
+  "id": "medieval_red_brick",
+  "label_ru": "Старинная кирпичная кладка",
+  "title": "Medieval Red Brick",
+  "source": "https://polyhaven.com/a/medieval_red_brick",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_red_brick/medieval_red_brick_diff_1k.jpg",
+      "original_md5": "217f3e9db4fa2a89dfa49d5bf5e5bf97",
+      "output_sha256": "72f9d1c0479ca5872b04e2c52cfb2074fa53f0e524c1a49afa7a033fee571d1d",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/medieval_red_brick/medieval_red_brick_nor_gl_1k.png",
+      "original_md5": "225cf849cabe720ffa66f268ea98a80f",
+      "output_sha256": "9f988c18c8d7ff36cdb3af0ec4962717a0ae618f0f7eb64cca5fd62a9b4ee9bf",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/medieval_red_brick/medieval_red_brick_arm_1k.png",
+      "original_md5": "62a0a830127d4494234ed31f0f226bd2",
+      "output_sha256": "5147d2747e6b30a5966369d8345024b285abdd9388d0276dc15123ca35ac5b9a",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "09_kremlin_brick"
+}

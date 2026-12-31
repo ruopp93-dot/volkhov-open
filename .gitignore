@@ -1,0 +1,18 @@
+.godot/
+.import/
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.apk
+*.aab
+
+# Local Codex tool executables and installer backups
+.codex-tools/bin/
+.codex-tools/RTK-LICENSE.txt
+AGENTS.md.before-lean-code-edits
+
+__pycache__/
+*.pyc

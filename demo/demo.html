@@ -1,0 +1,150 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Через Волхов — демо</title>
+<style>
+@font-face{font-family:Os;src:url(data:font/ttf;base64,__FONT__)}
+*{box-sizing:border-box}body{margin:0;background:#080e13;color:#fff4da;font:15px Arial,sans-serif;--accent:#ff683b;overflow:hidden}canvas,#shade{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#shade{background:linear-gradient(90deg,#060c13fa,#060c13a8 28%,transparent 60%),linear-gradient(0deg,#060b12ef,transparent 23% 78%,#060b12d6);pointer-events:none}
+header,footer{position:fixed;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between}header{top:4.5%}footer{bottom:6%}header div,button,.bar{display:flex;align-items:center;gap:12px}button{cursor:pointer;border:none;background:none;color:inherit;font:600 15px Arial;padding:0;justify-content:center;transition:.18s}button:hover{color:#ff9878}button:active{transform:translateY(2px)}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}small,.tag,output{font:bold 12px monospace;letter-spacing:1.6px;text-transform:uppercase}.logo{background:var(--accent);color:#0a1014;padding:0 10px 3px;font:700 24px Os;transform:skew(-10deg)}#watch{border:1px solid #fff4da66;padding:11px 18px;border-radius:30px;background:#0b1118aa}
+main{position:fixed;top:48%;transform:translateY(-50%);left:6%;pointer-events:none}main button{pointer-events:auto}.tag{color:#ff875d;display:flex;align-items:center;gap:10px}.tag:before{content:'';width:26px;height:2px;background:var(--accent)}h1{font:700 min(10vw,15vh)/.99 Os;text-transform:uppercase;letter-spacing:-.04em;margin:19px 0 34px;transform:skew(-6deg);padding-left:3px}em{color:var(--accent);font-style:normal}.cta{padding:17px 24px;color:#0b1114;background:var(--accent);border-radius:6px;gap:18px;font-size:16px}.cta:hover{background:#ff9367;color:black}
+.bar{background:#0b131df5;border:1px solid #ffffff36;border-radius:9px;padding:5px;gap:2px}.bar button{padding:12px 19px;font-size:14px;border-radius:6px}.bar .on{background:#fff0d6;color:#11171b}.bar svg{width:17px;height:17px}.slider{display:flex;align-items:center;gap:14px}.slider button{width:36px;height:36px;border-radius:50%;border:1px solid #ffffff65;background:#091018cc;font:23px monospace}input{width:16vw;accent-color:var(--accent);cursor:pointer}output{min-width:62px}#credit{position:fixed;bottom:1.4%;left:5%;font:10px monospace;color:#acb3bc}#pins button{position:absolute;background:#ffb855;color:#100f0e;width:36px;height:36px;border:3px solid #111b22;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 5px #ffb85532}#pins button.on{background:#fff5da;box-shadow:0 0 0 7px #ff683ba6}
+#panel{background:#0b121af5;padding:23px;width:325px;pointer-events:auto;border:1px solid #ffffff30;border-radius:10px}h2{font:600 31px Os;margin:10px 0}p{line-height:1.65;color:#d2d7d9}#panel .cta{width:100%}#panel nav{display:flex;justify-content:space-between;margin-bottom:16px}#panel nav button{border:1px solid #ffffff42;padding:8px 13px;border-radius:5px}#panel nav .on{background:#ffb855;color:black}dialog{background:#0b121a;color:white;padding:10px;border:1px solid #ffffff36;width:min(95vw,1100px);border-radius:10px}dialog::backdrop{background:#05090eea}video{display:block;width:100%;max-height:77vh}dialog button{margin:4px 2px 12px auto;padding:5px 12px}[hidden]{display:none!important}
+@media(max-width:750px){header{top:3%}small{font-size:10px;letter-spacing:1px}#watch{padding:9px;font-size:12px;gap:5px}.logo{font-size:19px}main{top:18%;transform:none}h1{font-size:min(16vw,9vh);margin:14px 0 24px}.tag{font-size:10px}footer{flex-direction:column-reverse;gap:10px;bottom:5%}.bar button{padding:10px 13px;font-size:12px;gap:6px}input{width:45vw}.cta{padding:13px;font-size:14px}#panel{position:fixed;left:5%;bottom:21%;padding:14px;width:90%}#panel nav{margin-bottom:8px}h2{font-size:22px;margin:6px 0}p{margin:6px 0 12px;font-size:13px}#credit{font-size:8px}#shade{background:linear-gradient(0deg,#070e16f5,transparent 40%,#070e1633 65%,#070e16ed)}}
+@media(max-height:520px){header{top:2%}footer{bottom:3%;flex-direction:row}.slider input{width:12vw}#credit,.tag{display:none}main{top:22%;transform:none}h1{font-size:12vh;margin:4px 0 12px}#panel{position:static;width:285px;padding:10px}#panel nav{margin:0}h2,p{margin:4px 0;font-size:15px}.cta{padding:10px}}
+</style>
+<canvas id="world"></canvas><div id="shade"></div><div id="pins"></div>
+<header><div><span class="logo">53</span><small>Великий Новгород</small></div><button id="watch"><svg viewBox="0 0 24 24"><path d="M7 4L20 12 7 20Z"/></svg>Запись из Godot</button></header>
+<main><section id="home"><div class="tag">Симулятор курьера</div><h1>Через<br><em>Волхов</em></h1><button class="cta" id="start">Выбрать заказ <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></section>
+<section id="panel" hidden><button id="back" hidden style="margin-bottom:12px;color:#ffc797">← К заказам</button><nav id="choices"></nav><div class="tag" id="status"></div><h2 id="name"></h2><p id="desc"></p><button id="act" class="cta"></button></section></main>
+<footer><div class="bar"><button id="map"><svg viewBox="0 0 24 24"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></svg>Карта</button><button class="on" id="street"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21q0-7 8-7t8 7"/></svg>Курьер</button><button id="ascii"><svg viewBox="0 0 24 24"><path d="M9 3 6 21M18 3l-3 18M3 9h18M2 15h18"/></svg>Символы</button></div><div class="slider"><button id="out" aria-label="Отдалить">−</button><input id="zoom" type="range" min="0" max="1000" aria-label="Масштаб"><button id="in" aria-label="Приблизить">+</button><output></output></div></footer>
+<div id="credit">© OpenStreetMap contributors · OpenFreeMap · OpenMapTiles</div>
+<dialog><button id="close">Закрыть ✕</button><video controls playsinline preload="none" src="data:video/mp4;base64,__VIDEO__"></video></dialog>
+<script>
+const $=s=>document.querySelector(s),v=$('canvas'),g=v.getContext('2d'),paths=__ROUTES__,city=new Image,street=new Image,dialog=$('dialog'),movie=$('video')
+city.src='data:image/png;base64,__CITY__';street.src='data:image/png;base64,__STREET__'
+const jobs=[['Кофейня Леры','Два капучино','Гостиный двор',350],['Пекарня','Пироги с яблоком','Кремлёвский парк',420],['Цветочная','Букет для мамы','Софийская площадь',530],['Книжная лавка','Сборник легенд','Набережная',480]]
+let w,h,dpr,phone,level=.76,target=level,hero=paths[0][0][0],choice=0,phase=0,pos=0,prev=0,ready=false
+const clamp=t=>Math.max(0,Math.min(1,t)),mix=(x,y,t)=>x+(y-x)*t,zoom=t=>{target=clamp(t);$('#zoom').value=target*1000}
+function resize(){w=innerWidth;h=innerHeight;phone=w<=750&&h>520;dpr=Math.min(devicePixelRatio,2);v.width=w*dpr;v.height=h*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+onresize=resize;resize();zoom(level)
+function select(i){choice=i;update()}
+for(let i=0;i<4;i++)for(let id of ['#pins','#choices']){let b=document.createElement('button');b.textContent=i+1;b.title=jobs[i][0];b.onclick=()=>select(i);$(id).append(b)}
+function update(){
+let [place,goods,end,pay]=jobs[choice]
+$('#choices').hidden=!!phase;$('#back').hidden=!phase||phase===5
+for(let b of document.querySelectorAll('#pins button,nav button'))b.classList.toggle('on',+b.textContent===choice+1)
+$('#status').textContent=['Заказ 0'+(choice+1),'В пути к выдаче','Заказ готов','В пути к клиенту','Клиент на месте','Доставлено'][phase]
+$('#name').textContent=phase===5?'+'+pay+' ₽':phase<3?place:end
+$('#desc').textContent=goods+' · '+pay+' ₽'+(phase<3?' → '+end:'')
+$('#act').textContent=['Принять заказ','Пропустить поездку','Забрать заказ','Пропустить поездку','Передать заказ','Выбрать заново'][phase]
+}
+update()
+$('#back').onclick=()=>{phase=0;hero=paths[0][0][0];zoom(.18);update()}
+$('#act').onclick=()=>{
+if(phase===5){phase=0;hero=paths[0][0][0];zoom(.18)}
+else{if(phase%2)hero=paths[choice][phase===1?0:1].at(-1);else zoom(.76);phase++;pos=0}update()}
+$('#map').onclick=$('#start').onclick=()=>zoom(.18)
+$('#street').onclick=()=>zoom(.76);$('#ascii').onclick=()=>zoom(1)
+$('#out').onclick=()=>zoom(target-.10);$('#in').onclick=()=>zoom(target+.10)
+$('#zoom').oninput=e=>zoom(e.target.value/1000)
+onwheel=e=>{if(!dialog.open)zoom(target-Math.sign(e.deltaY)*.045)}
+onkeydown=e=>{if(!dialog.open&&e.code==='KeyM')zoom(target<.5?.76:.18)}
+let pinch
+v.ontouchstart=e=>{if(e.touches.length===2)pinch=[dist(e),target]}
+function dist(e){let [a,b]=e.touches;return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+v.ontouchmove=e=>{if(pinch&&e.touches.length===2)zoom(pinch[1]+Math.log(dist(e)/pinch[0])*.42)}
+$('#watch').onclick=()=>{dialog.showModal();movie.currentTime=0;movie.play().catch(()=>{})}
+$('#close').onclick=()=>dialog.close();dialog.onclose=()=>movie.pause()
+const off=(w,h)=>{let a=document.createElement('canvas');a.width=w;a.height=h;return a.getContext('2d',{willReadFrequently:true})}
+const atlas=off(16*9,512*14),sample=off(600,300),symbols=' .:-=+/><x7X$#@M'
+atlas.font='bold 14px monospace';atlas.textBaseline='top'
+for(let n=0;n<512;n++){
+ atlas.fillStyle='rgb('+[(n>>6)*36,((n>>3)&7)*36,(n&7)*36].join(',')+')'
+ for(let i=0;i<16;i++)atlas.fillText(symbols[i],9*i,n*14)
+}
+let cached='',texture=off(1,1),ax,ay,aw,ah
+function art(x,y,z){
+let cw=.54,ch=.84,cols=Math.min(560,Math.ceil(w/z/cw)+80),rows=Math.min(290,Math.ceil(h/z/ch)+50)
+let key=[Math.floor(x/16),Math.floor(y/16),Math.floor(Math.log(z)*3),w,h].join()
+if(key!==cached){
+ cached=key;ax=Math.floor(x/cw-cols/2)*cw;ay=Math.floor(y/ch-rows/2)*ch;aw=cols*cw;ah=rows*ch
+ sample.drawImage(street,ax,ay,aw,ah,0,0,cols,rows)
+ let data=sample.getImageData(0,0,cols,rows).data
+ texture.canvas.width=cols*9;texture.canvas.height=rows*14
+ texture.fillStyle='#060914';texture.fillRect(0,0,cols*9,rows*14)
+ for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){
+ let k=(j*cols+i)*4,a=Math.sin((i+Math.round(ax/cw))*123.4+(j+Math.round(ay/ch))*3.721)*4312,r=a-Math.floor(a)
+ let red=data[k],green=data[k+1],blue=data[k+2],f=.88+r*1.04
+ if(blue>red*3&&r>.94)f*=1.6
+ let q=t=>Math.min(7,Math.round(t*f/36)),n=q(red)*64+q(green)*8+q(blue)
+ let index=Math.min(15,Math.floor((red*.3+green*.55+blue*.15)*f*.071+3*r))
+ texture.drawImage(atlas.canvas,index*9,n*14,9,14,i*9,j*14,9,14)
+ }
+}
+g.drawImage(texture.canvas,ax,ay,aw,ah)
+}
+function rider(x,y,z,t){
+ g.save();g.translate(x,y)
+ if(z<2){g.fillStyle='#75ffda';g.shadowBlur=14;g.shadowColor='#69ffcf';g.beginPath();g.arc(0,0,7,0,7);g.fill();g.restore();return}
+ let u=z*.82
+ g.scale(u,u)
+ let halo=g.createRadialGradient(0,-5,2,0,-5,16);halo.addColorStop(0,'#000110');halo.addColorStop(.23,'#050611cf');halo.addColorStop(.51,'#fe8c341d');halo.addColorStop(1,'#ff912500');g.fillStyle=halo;g.fillRect(-18,-24,36,37)
+ let rows=['      /###\\','     /@@@@@>','     X@@#==:','     |@X ..|','  +===+####/',' /####|@@@X\\',' | 53 |@@@|+',' |####|@@@|#',' +====+##X/','    /XX|XX|','    |X/ |X|','   /#/  |#>','  ===   ===']
+ if((phase===1||phase===3)&&Math.sin(t*.02)>0){rows[11]='    |#|  \\#>';rows[12]='    ==    =='}
+ g.scale(.74,1.02);g.font='bold 1.14px monospace'
+ rows.forEach((s,j)=>[...s].forEach((ch,i)=>{if(ch===' ')return
+ g.fillStyle=j>=9?'#b8c5df':j>=4&&i<7?'#ffc04e':j===3&&i>=8?'#fff5cd':i<7?'#ff8148':'#ff4028'
+ g.fillText(ch,i-7,j-12)}))
+ g.restore()
+}
+let mode='',lastDraw=''
+function frame(t){
+ let dt=Math.min(.06,(t-prev)/1000);prev=t
+ if(!dialog.open&&(phase===1||phase===3)){
+ let leg=paths[choice][phase===1?0:1];pos+=dt*leg.length/6
+ let i=Math.floor(pos)
+ if(i>=leg.length-1){hero=leg.at(-1);phase++;update()}
+ else hero=leg[i].map((p,j)=>mix(p,leg[i+1][j],pos-i))
+ }
+ level=mix(level,target,1-Math.exp(-dt*8));if(Math.abs(level-target)<.0003)level=target
+ let drawKey=[w,h,level,phase,choice,pos].join(',')
+ if(lastDraw===drawKey){requestAnimationFrame(frame);return}
+ lastDraw=drawKey
+ let z=.068*Math.pow(560,level),overview=level<.371,blend=clamp((level-.36)/.2)
+ let focusX=mix(1565,hero[0],blend),focusY=mix(1530,hero[1],blend)
+ let px=phone?w*mix(.5,phase?.51:.68,blend):w*.66,py=phone?h*mix(.30,phase?.36:.52,blend):h*.50
+ let scale=z*(phone?.65:Math.min(1.35,w/1280))
+ 
+ let x=focusX+(w/2-px)/scale,y=focusY+(h/2-py)/scale-5*blend
+ let current=overview?'map':level>.88?'ascii':'street'
+ if(mode!==current||$('#choices').hidden!==!!phase||$('#panel').hidden===(overview||!!phase)){
+ mode=current
+ for(let b of document.querySelectorAll('.bar button'))b.classList.toggle('on',b.id===mode)
+ $('#panel').hidden=!(overview||phase);$('#home').hidden=!$('#panel').hidden
+ $('#pins').hidden=!overview||!!phase
+ }
+ $('#pins').hidden=!overview||!!phase
+ $('output').textContent='×'+z.toFixed(2)
+ g.fillStyle='#080e15';g.fillRect(0,0,w,h)
+ g.save();g.translate(w/2,h/2);g.scale(scale,scale);g.translate(-x,-y)
+ if(z<.75)g.drawImage(city,-6144,-4096,16384,12288)
+ g.globalAlpha=clamp((z-.24)/.42);g.drawImage(street,0,0);g.globalAlpha=1
+ if(z>3.7){g.globalAlpha=clamp((z-3.7)/2);art(x,y,scale);g.globalAlpha=1}
+ if(overview||phase===1||phase===3){
+ paths[choice].forEach((leg,j)=>{
+ if(phase>2&&j===0||phase===5||phase===1&&j===1&&!overview)return
+ g.beginPath();leg.forEach(([a,b])=>g.lineTo(a,b));g.lineWidth=3/scale;g.strokeStyle=j?'#76eace':'#ffba58';g.stroke()
+ let [a,b]=leg.at(-1);g.fillStyle=g.strokeStyle;g.beginPath();g.arc(a,b,7/scale,0,7);g.fill()
+ })
+ }
+ g.restore()
+ Array.from($('#pins').children).forEach((b,i)=>{
+ let [a,c]=paths[i][0].at(-1)
+ b.style.left=px+(a-focusX)*scale+'px'
+ b.style.top=py+(c-focusY+5*blend)*scale+'px'
+ b.style.transform='translate(-50%,-50%) scale('+Math.max(.44,Math.min(1,scale*7))+')'
+ })
+ rider(px,py+5*blend*scale,scale,t)
+ requestAnimationFrame(frame)
+}
+Promise.all([street.decode(),city.decode()]).then(()=>requestAnimationFrame(frame))
+</script>
+<!-- __LICENSE__ -->
+</html>

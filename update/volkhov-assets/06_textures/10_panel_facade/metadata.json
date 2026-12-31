@@ -1,0 +1,50 @@
+{
+  "id": "precast_concrete_wall",
+  "label_ru": "Бетон панели",
+  "title": "Precast Concrete Wall",
+  "source": "https://polyhaven.com/a/precast_concrete_wall",
+  "license": "CC0",
+  "authors": {
+    "Dimitrios Savva": "All"
+  },
+  "dimensions_m": [
+    1589.999794960022,
+    1589.999794960022
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/precast_concrete_wall/precast_concrete_wall_diff_1k.jpg",
+      "original_md5": "a81db0908af210e31adddb0f3c008390",
+      "output_sha256": "6de50a734befbddc9f886af99ae8102f6011c88c8d31aa0b34b50f483349093c",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/precast_concrete_wall/precast_concrete_wall_nor_gl_1k.png",
+      "original_md5": "15be43901879b9336dae2c28d389e765",
+      "output_sha256": "919e15480865d55e1b2a9020eb3f50d019062540e4938a02cc700c8a02ae57e3",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/precast_concrete_wall/precast_concrete_wall_arm_1k.png",
+      "original_md5": "8c5dc7862d65a57e3984bdc73e03eb4a",
+      "output_sha256": "f27912c28748a9787a310341cbd91f14f2574dce091f0ef63673ce814382eed9",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "10_panel_facade"
+}

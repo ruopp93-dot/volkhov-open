@@ -1,0 +1,54 @@
+{
+  "status": "ImageGen unavailable (429 usage limit); AI generation pending",
+  "generated_turnaround_count": 0,
+  "references": [
+    {
+      "path": "references_open_license/01_novgorod_5_storey_PD.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1080,
+        720
+      ],
+      "sha256": "9ba8c878baa9a59cec2b4535f0aca4936e9e94649f7207ff8abce93e21424f83"
+    },
+    {
+      "path": "references_open_license/02_novgorod_MJK_CC_BY_SA_3.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "055e3c00d075ba4e83b9c2ea150d596ff443071b69977a3c9a81173210319c1a"
+    },
+    {
+      "path": "references_open_license/03_panel_9_storey_yakutsk_CC0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        3264,
+        2448
+      ],
+      "sha256": "685839384abeec643565ac24ca458ce68f901a8f806e8302989f869903dd17d3"
+    },
+    {
+      "path": "references_open_license/04_novgorod_herman_street_CC_BY_SA_4.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1920,
+        886
+      ],
+      "sha256": "1623594f82d0bbbc26d6d9dd992fd6109a9872efbdb0a83445a6f7b60df6988f"
+    },
+    {
+      "path": "references_open_license/05_novgorod_popova_16_9_storey_CC_BY_3.0.jpg",
+      "type": "open_license_photo_reference",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "3e1268f68a2aa3c600f99e5aa412d7376375ba06f005d629799ebf49abb11d83"
+    }
+  ],
+  "planned_turnaround_count": 4,
+  "prompts": "prompts.md",
+  "licenses": "references_open_license/LICENSES.md"
+}
