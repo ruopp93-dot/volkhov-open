@@ -1,0 +1,50 @@
+{
+  "id": "denim_fabric",
+  "label_ru": "Ткань одежды",
+  "title": "Denim Fabric",
+  "source": "https://polyhaven.com/a/denim_fabric",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    100.00000149011612,
+    99.99999403953552
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+      "original_md5": "3835b5e277dd99784bfe68d985da14ae",
+      "output_sha256": "d6d0254e2c90768482b0be8cfdc16e18117acc92bad00d406fd4b9be24facdec",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/denim_fabric/denim_fabric_nor_gl_1k.png",
+      "original_md5": "a69dde8ef7f9943fe3a62805b5357eb2",
+      "output_sha256": "9417b99fdf7c0c06c9034e81989964cb95e8ce10a998b2b145c6c540752c4a19",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/denim_fabric/denim_fabric_arm_1k.png",
+      "original_md5": "957dd614b5c568322a896901d7f364e7",
+      "output_sha256": "e08e66b8bb24f8c5e9977e963f44277793bec83f74ccaf528dce14dcdb238c4f",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "22_fabric"
+}

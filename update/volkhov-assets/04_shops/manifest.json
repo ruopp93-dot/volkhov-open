@@ -1,0 +1,59 @@
+{
+  "category": "shops",
+  "project": "Через Волхов",
+  "status": "pending",
+  "reason": "ImageGen HTTP 429 usage_limit_reached; no raster assets generated",
+  "provider": "built-in ImageGen",
+  "items": [
+    {
+      "id": "S01",
+      "file": "s01_branded_groceries.png",
+      "status": "pending",
+      "views": [
+        "Magnit front",
+        "Pyaterochka front",
+        "Magnit side",
+        "Pyaterochka side"
+      ],
+      "commercialUsage": "Trademark clearance required or replace"
+    },
+    {
+      "id": "S02",
+      "file": "s02_generic_shops.png",
+      "status": "pending",
+      "views": [
+        "Products shop",
+        "Bakery",
+        "Pharmacy",
+        "Parcel point"
+      ],
+      "commercialUsage": "Generic signage"
+    },
+    {
+      "id": "S03",
+      "file": "s03_generic_supermarkets.png",
+      "status": "pending",
+      "views": [
+        "Neighborhood grocery A front",
+        "Neighborhood grocery B front",
+        "A service elevation",
+        "B service elevation"
+      ],
+      "commercialUsage": "Generic signage"
+    },
+    {
+      "id": "S04",
+      "file": "s04_shop_components.png",
+      "status": "pending",
+      "views": [
+        "Sliding doors",
+        "Service door",
+        "Brick/window",
+        "Café window",
+        "Pharmacy fascia",
+        "Parcel entrance ramp"
+      ],
+      "commercialUsage": "Generic signage"
+    }
+  ]
+}

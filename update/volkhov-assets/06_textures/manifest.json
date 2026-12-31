@@ -1,0 +1,1105 @@
+[
+  {
+    "id": "asphalt_01",
+    "label_ru": "Дорожный асфальт",
+    "title": "Asphalt 01",
+    "source": "https://polyhaven.com/a/asphalt_01",
+    "license": "CC0",
+    "authors": {
+      "Dario Barresi": "Processing ",
+      "Charlotte Baglioni": "Photography"
+    },
+    "dimensions_m": [
+      2079.9994468688965,
+      2079.9996852874756
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+        "original_md5": "43c88946c38109d77a24456686a376f9",
+        "output_sha256": "99b6f6bdfbd09279f3f550ac9593336df541aa2319537566eeb3e737d8512010",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/asphalt_01/asphalt_01_nor_gl_1k.png",
+        "original_md5": "92073fccc4695561000d59383028851e",
+        "output_sha256": "1a98112f1465a75dd2230e05dd13e8785cb454428c74a469915b84df6c97acbf",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/asphalt_01/asphalt_01_arm_1k.png",
+        "original_md5": "4c63c95bb6f47ad9d38ed5c092f71aa2",
+        "output_sha256": "9738f8c9f2dba8e9c1a0a9476b2a6e5d24b79f41d26f9ad353600de488eaf03d",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "01_asphalt"
+  },
+  {
+    "id": "road_damaged",
+    "label_ru": "Повреждённая дорога",
+    "title": "Road Damaged",
+    "source": "https://polyhaven.com/a/road_damaged",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions_m": [
+      2200.000047683716,
+      2200.000047683716
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged/road_damaged_diff_1k.jpg",
+        "original_md5": "83a4a1e4ffff72e32b56fbb3e3cfdedb",
+        "output_sha256": "40286b168d8e2990a68c1a97e0162218cc4222b686f2810b8047783d573eddff",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/road_damaged/road_damaged_nor_gl_1k.png",
+        "original_md5": "eef27687dc9169d424fce566c3c9e2a2",
+        "output_sha256": "426819308e7b9da83ed0a71f39b75b3aa4b4447bda4aee3b8f294a106195ed99",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/road_damaged/road_damaged_arm_1k.png",
+        "original_md5": "bf028254d45f37a2a65a9799f0910573",
+        "output_sha256": "de01c64e64bf8c2a5e3bdbdf193b52f422a4bc1bde2a4d77312e7496ddf626d7",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "02_road_cracks"
+  },
+  {
+    "id": "rectangular_paving",
+    "label_ru": "Тротуарная плитка",
+    "title": "Rectangular Paving",
+    "source": "https://polyhaven.com/a/rectangular_paving",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_paving/rectangular_paving_diff_1k.jpg",
+        "original_md5": "bed8a330f7a03e21be9c719a25bb6a89",
+        "output_sha256": "23f3da5644a95fbcc1916165c8b03ac74d0836ce4b6f5bf2a28b0266dcdf84c5",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rectangular_paving/rectangular_paving_nor_gl_1k.png",
+        "original_md5": "12b11b796cdc3e0d31d6d78ab5fd692a",
+        "output_sha256": "dd55ac9d8a6f01eb373cda8c3b2f7756953cc391c6db1a22b0609dfcd98a9110",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rectangular_paving/rectangular_paving_arm_1k.png",
+        "original_md5": "ff218b5b6e104361813531f61f75636a",
+        "output_sha256": "a705d3c76f5f9cffd7f17138d13ceb02f4533a28b255af0a6d9ad6e1a8018f81",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "03_paver"
+  },
+  {
+    "id": "cobblestone_floor_01",
+    "label_ru": "Брусчатка центра",
+    "title": "Cobblestone Floor 01",
+    "source": "https://polyhaven.com/a/cobblestone_floor_01",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      1000,
+      1000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_01/cobblestone_floor_01_diff_1k.jpg",
+        "original_md5": "ef7a4b9314ccd7f11ea07a06b81e515a",
+        "output_sha256": "7630d6a59501cab4d2295b2be47bad892b8dae49895b4bee6bc26fd45c423e05",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cobblestone_floor_01/cobblestone_floor_01_nor_gl_1k.png",
+        "original_md5": "138856f743ccc0c13dad1c5e37dfce9c",
+        "output_sha256": "d14a5b1f57c68639fd6f39a76853af071c50c13521b9e548e4c1e67db3d796f2",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cobblestone_floor_01/cobblestone_floor_01_arm_1k.png",
+        "original_md5": "f5c1564ee458feeefdaedfd5e45d9401",
+        "output_sha256": "8d83ac32e852221fe068f61392df3c599723a33e41f9d273729d3670adb8b7d1",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "04_cobblestone"
+  },
+  {
+    "id": "concrete",
+    "label_ru": "Бетон",
+    "title": "Concrete",
+    "source": "https://polyhaven.com/a/concrete",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      4000,
+      4000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete/concrete_diff_1k.jpg",
+        "original_md5": "795b1fbb460fb38d29c5859ff2c4b5d4",
+        "output_sha256": "046c0e2aebe31e6043a6bc074e779f6a345f1d823d0ca1c69446c5cabadefa8a",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete/concrete_nor_gl_1k.png",
+        "original_md5": "9f69088e4432862c751bf8584681a6a1",
+        "output_sha256": "f7535c51a712b66c506a2968ceeddf8f42e13e40f87cfd1bafa40f1f56b89d3d",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete/concrete_arm_1k.png",
+        "original_md5": "15ee6752847ff0712df20eeb412f9330",
+        "output_sha256": "8e519b87aebfa95098e13e6466fbb038e619964e494df43cdd561d0a4cadaf48",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "05_concrete"
+  },
+  {
+    "id": "terrazzo_tiles",
+    "label_ru": "Крошка и плитка подъездов",
+    "title": "Terrazzo Tiles",
+    "source": "https://polyhaven.com/a/terrazzo_tiles",
+    "license": "CC0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terrazzo_tiles/terrazzo_tiles_diff_1k.jpg",
+        "original_md5": "12c27a579c2ed49de854b8a86e33647b",
+        "output_sha256": "462e3e719cda0472a33152523cf5ca2fc660e1c5869348be1609ba3dca12a2ef",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_nor_gl_1k.png",
+        "original_md5": "6f15863e9728ea32210b114f1e526b6d",
+        "output_sha256": "6631703ae7550de8b36a6ff295481283f4d04762ff17cca536f883bb8f649e82",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_arm_1k.png",
+        "original_md5": "9b09bd0272cd39fd62db577f13a08ea5",
+        "output_sha256": "7ba4fbe817e3cb4d2b23c4400935496b2d3fda9ee6a41794b3df2855f1086cc5",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "06_entry_floor"
+  },
+  {
+    "id": "brown_floor_tiles",
+    "label_ru": "Плитка магазина",
+    "title": "Brown Floor Tilles",
+    "source": "https://polyhaven.com/a/brown_floor_tiles",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      1700.0000476837158,
+      1700.0000476837158
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_floor_tiles/brown_floor_tiles_diff_1k.jpg",
+        "original_md5": "6bff33d5ac96c8ef912210bfdfb8411f",
+        "output_sha256": "64a5e4af8521883fb82a2e17971f785bfedcbb55bc14fa2d339bc806cbea61b6",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/brown_floor_tiles/brown_floor_tiles_nor_gl_1k.png",
+        "original_md5": "cdcaa4485c0fbcebb1bc24fb733b3f3b",
+        "output_sha256": "db0f01cb9812a37c61956e26c6a0bbe7b2c40aae50dec62f2617c834ee75dc46",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/brown_floor_tiles/brown_floor_tiles_arm_1k.png",
+        "original_md5": "9b954a59c5d48572bbfb88948705ed41",
+        "output_sha256": "51716257f67bb40fbf92bfb858342979210e2c7b7cabe9e86a379c1db4c3fcd3",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "07_tile"
+  },
+  {
+    "id": "red_brick",
+    "label_ru": "Красный кирпич",
+    "title": "Red Brick",
+    "source": "https://polyhaven.com/a/red_brick",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      1399.999976158142,
+      1399.999976158142
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+        "original_md5": "269e69449755abd1ede473e634b670e7",
+        "output_sha256": "6dea3a2b5a3185ff48d299d182c405a9f787129d79677792db6de4afd81c47f6",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/red_brick/red_brick_nor_gl_1k.png",
+        "original_md5": "f3f92057f5af1b90d747dd01717740ab",
+        "output_sha256": "845da495cc98c3653fed4519a4f43deab18882a43c49bb8e7e3da1daf23a611d",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/red_brick/red_brick_arm_1k.png",
+        "original_md5": "c2b50e1fa6c6f8ee77072faf4efd8a9e",
+        "output_sha256": "4d0af23f98dd7bb0f6c2d864c64e7f505565af945b73c9fe4c8226165a738b9e",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "08_brick"
+  },
+  {
+    "id": "medieval_red_brick",
+    "label_ru": "Старинная кирпичная кладка",
+    "title": "Medieval Red Brick",
+    "source": "https://polyhaven.com/a/medieval_red_brick",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_red_brick/medieval_red_brick_diff_1k.jpg",
+        "original_md5": "217f3e9db4fa2a89dfa49d5bf5e5bf97",
+        "output_sha256": "72f9d1c0479ca5872b04e2c52cfb2074fa53f0e524c1a49afa7a033fee571d1d",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/medieval_red_brick/medieval_red_brick_nor_gl_1k.png",
+        "original_md5": "225cf849cabe720ffa66f268ea98a80f",
+        "output_sha256": "9f988c18c8d7ff36cdb3af0ec4962717a0ae618f0f7eb64cca5fd62a9b4ee9bf",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/medieval_red_brick/medieval_red_brick_arm_1k.png",
+        "original_md5": "62a0a830127d4494234ed31f0f226bd2",
+        "output_sha256": "5147d2747e6b30a5966369d8345024b285abdd9388d0276dc15123ca35ac5b9a",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "09_kremlin_brick"
+  },
+  {
+    "id": "precast_concrete_wall",
+    "label_ru": "Бетон панели",
+    "title": "Precast Concrete Wall",
+    "source": "https://polyhaven.com/a/precast_concrete_wall",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions_m": [
+      1589.999794960022,
+      1589.999794960022
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/precast_concrete_wall/precast_concrete_wall_diff_1k.jpg",
+        "original_md5": "a81db0908af210e31adddb0f3c008390",
+        "output_sha256": "6de50a734befbddc9f886af99ae8102f6011c88c8d31aa0b34b50f483349093c",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/precast_concrete_wall/precast_concrete_wall_nor_gl_1k.png",
+        "original_md5": "15be43901879b9336dae2c28d389e765",
+        "output_sha256": "919e15480865d55e1b2a9020eb3f50d019062540e4938a02cc700c8a02ae57e3",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/precast_concrete_wall/precast_concrete_wall_arm_1k.png",
+        "original_md5": "8c5dc7862d65a57e3984bdc73e03eb4a",
+        "output_sha256": "f27912c28748a9787a310341cbd91f14f2574dce091f0ef63673ce814382eed9",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "10_panel_facade"
+  },
+  {
+    "id": "concrete_tile_facade",
+    "label_ru": "Фасадная облицовка",
+    "title": "Concrete Tile Facade",
+    "source": "https://polyhaven.com/a/concrete_tile_facade",
+    "license": "CC0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "dimensions_m": [
+      2089.9999141693115,
+      2089.9999141693115
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+        "original_md5": "73a90c8d921e477164100855aad21bc6",
+        "output_sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.png",
+        "original_md5": "1715f04229fa54b18166d203ffba91c5",
+        "output_sha256": "c53bd702ce5c6146920956e74cab83ff914e698344a572b3bdf1dd12afc51eaa",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_tile_facade/concrete_tile_facade_arm_1k.png",
+        "original_md5": "cb00438447459141a1944181fc4f5676",
+        "output_sha256": "4800bfd61ffe9f8f9b9205153414878ed28c02aa42c66f7ab1eff58a3a132bd7",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "11_facade_tile"
+  },
+  {
+    "id": "grey_plaster",
+    "label_ru": "Штукатурка",
+    "title": "Grey Plaster",
+    "source": "https://polyhaven.com/a/grey_plaster",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      1000,
+      1000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_diff_1k.jpg",
+        "original_md5": "42d2ffe5338fcc0065e28076cbe15eba",
+        "output_sha256": "dcf34c5f3801cc43189f0edae3c430b602c827956e9d6ce4b89a85e53e952da9",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_plaster/grey_plaster_nor_gl_1k.png",
+        "original_md5": "4d5d05acb6bb356d6b07f7ab76f3acdc",
+        "output_sha256": "4b7bf37ecab281189d80010be9a3990bcd4fda7384afef19f87a643ac3a23e82",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_plaster/grey_plaster_arm_1k.png",
+        "original_md5": "ffb15cb50bb7a0c785d8d2580a3e219b",
+        "output_sha256": "b28877e36f40690a1084519659567e7751126a9fdb36ed9b8e599871f336b7f7",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "12_plaster"
+  },
+  {
+    "id": "rusty_metal",
+    "label_ru": "Ржавый металл",
+    "title": "Rusty Metal",
+    "source": "https://polyhaven.com/a/rusty_metal",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      1500,
+      1500
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal/rusty_metal_diff_1k.jpg",
+        "original_md5": "ba829f953270d3ad87d8e86d840f71d6",
+        "output_sha256": "b532f22a08a9c36b5adf785373e213cd635a2d3769cb61196bbf5404cce7cd43",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rusty_metal/rusty_metal_nor_gl_1k.png",
+        "original_md5": "6671379dccc22b1e143562072f7d41c0",
+        "output_sha256": "9a8b6a2267e0c3ff94de1c95aae72207d9f27bf8af6fdebcb8e97be48a28e33d",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/rusty_metal/rusty_metal_arm_1k.png",
+        "original_md5": "103b563cdc2c596ce8f18e38de8fe781",
+        "output_sha256": "b1a02bfdd08fcc85507ddaac5eda2b481034dd8e9466e1d977978ad33e6fd1fb",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "13_steel"
+  },
+  {
+    "id": "painted_metal_shutter",
+    "label_ru": "Металлическая дверь/рольставня",
+    "title": "Painted Metal Shutter",
+    "source": "https://polyhaven.com/a/painted_metal_shutter",
+    "license": "CC0",
+    "authors": {
+      "Dario Barresi": "Baking",
+      "Rico Cilliers": "Processing ",
+      "Charlotte Baglioni": "Photography"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_diff_1k.jpg",
+        "original_md5": "b2b648a56ca737d51999525e857f499a",
+        "output_sha256": "278394aabcb5a5bd560d9904358682acc5af23666b22bd1f12558789da4aa4d2",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_metal_shutter/painted_metal_shutter_nor_gl_1k.png",
+        "original_md5": "1e67fb99512cdc4763e8b781041b8d85",
+        "output_sha256": "4df629c0cf76a1a1473dd52748d3fdd0416f430b1ac08dc59f931775d7c2aa06",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_metal_shutter/painted_metal_shutter_arm_1k.png",
+        "original_md5": "07c1c064c9b04857c36f31f6a2401d61",
+        "output_sha256": "3efdb295e2fb549d88cf5dd153871cb0b75e3bd3e9b89a5c795176aecf70dcb3",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "14_shutter"
+  },
+  {
+    "id": "dark_wooden_planks",
+    "label_ru": "Деревянные доски",
+    "title": "Dark Wooden Planks",
+    "source": "https://polyhaven.com/a/dark_wooden_planks",
+    "license": "CC0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wooden_planks/dark_wooden_planks_diff_1k.jpg",
+        "original_md5": "7ec8fe3e0b84289a4add3b10a54090bb",
+        "output_sha256": "e8216baa6b2d701b5523fcb904d45570acf7b96d160ef815e96e2dbfa82bdd9b",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/dark_wooden_planks/dark_wooden_planks_nor_gl_1k.png",
+        "original_md5": "0bd4333ee358538a25639c379a148cec",
+        "output_sha256": "d1d63096b0e57afc11c27136a957e189da6f3a50d5ea91b3a63f5f1f0e03a6c0",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/dark_wooden_planks/dark_wooden_planks_arm_1k.png",
+        "original_md5": "5554e095a6b65e7d7153a5e2bb5cdf19",
+        "output_sha256": "63bfbce5d3a82828210fc2a7bfc0770f686e875bc0fe45ca453197cabb1ccc6f",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "15_wood"
+  },
+  {
+    "id": "grass_ground",
+    "label_ru": "Трава",
+    "title": "Grass Ground",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "license": "CC0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "dimensions_m": [
+      2509.999990463257,
+      2509.999990463257
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+        "original_md5": "299047258586c762735b7284d3c662c3",
+        "output_sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grass_ground/grass_ground_nor_gl_1k.png",
+        "original_md5": "2e799a8262487811e672cb8a847bd64c",
+        "output_sha256": "839a54e2b2ba24adb4bf0a7b56ffd7cd71f5bc307b61538be1d775c95e56da19",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grass_ground/grass_ground_arm_1k.png",
+        "original_md5": "a081f1a80097fbb3f29e0b2ad3dcff75",
+        "output_sha256": "cd433189bf519f0353335fe513b3c5033b60b1360070634bde63956a29a62b52",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "16_grass"
+  },
+  {
+    "id": "park_dirt",
+    "label_ru": "Парковый грунт",
+    "title": "Park Dirt",
+    "source": "https://polyhaven.com/a/park_dirt",
+    "license": "CC0",
+    "authors": {
+      "Christopher Melani": "All"
+    },
+    "dimensions_m": [
+      3000,
+      3000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/park_dirt/park_dirt_diff_1k.jpg",
+        "original_md5": "886c84c87cc21d5379675dfa404c9cc9",
+        "output_sha256": "5c4b518f993c845b25a8d1a54b35b8657b85f93c21c54df7802f33b02771dcc1",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/park_dirt/park_dirt_nor_gl_1k.png",
+        "original_md5": "25937ae1333ea98d414fc570d543d6bf",
+        "output_sha256": "09b17d988ce086bcf64a4eb6cb11f0e1b1c9bacf77de715aeaa0bf2ab535dc1b",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/park_dirt/park_dirt_arm_1k.png",
+        "original_md5": "58a5a50ed21a09a06ec1dcadc3596d31",
+        "output_sha256": "98cb6c727a0d8d0d46e4ff4d87fbaf9b733ba8ff7c67853e3e5e48ec7dc90cdb",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "17_soil"
+  },
+  {
+    "id": "gravel",
+    "label_ru": "Гравий",
+    "title": "Gravel",
+    "source": "https://polyhaven.com/a/gravel",
+    "license": "CC0",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_diff_1k.jpg",
+        "original_md5": "a4cbe2105f51b692057d70459c56b4a3",
+        "output_sha256": "9f668e7926d2e8347eddc9090360da26848b55a12ba306e332cd08ac98c534cf",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/gravel/gravel_nor_gl_1k.png",
+        "original_md5": "4e7c0901a2c91d7ea91720ccc3d3aa0f",
+        "output_sha256": "751a0f68ff34e3d55222191e44f960c608130ce2e795e2542790d32dcd35ddb8",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/gravel/gravel_arm_1k.png",
+        "original_md5": "83f83c2f9ce18dd7ec7d502b99254343",
+        "output_sha256": "6b6989a323208ad81ff252fbf6ee1137e87dfee54bbb27b3146a1289b0d5d51c",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "18_gravel"
+  },
+  {
+    "id": "snow_01",
+    "label_ru": "Зимний снег",
+    "title": "Snow 01",
+    "source": "https://polyhaven.com/a/snow_01",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      2000,
+      2000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_diff_1k.jpg",
+        "original_md5": "1e1ad483b74fddd3be67cfb638d42460",
+        "output_sha256": "bf71d93b7e47fe29bfb6ae11626439535b647da041b979ba5303ce8b0a862d53",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/snow_01/snow_01_nor_gl_1k.png",
+        "original_md5": "c556c13cacc70545a395e9daeaa67ef9",
+        "output_sha256": "91f0b13313f447551f26be60a9e39b1268b087b70e1cd189eddc95334d06eed7",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/snow_01/snow_01_arm_1k.png",
+        "original_md5": "296649ad95c1120bac82d08c4ccf1888",
+        "output_sha256": "5e0bd15cd93d9f36e80bd703b5c57ab22b909c345566e94ae15810c223bd68df",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "19_snow"
+  },
+  {
+    "id": "bark_brown_01",
+    "label_ru": "Кора деревьев",
+    "title": "Bark Brown 01",
+    "source": "https://polyhaven.com/a/bark_brown_01",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      999.9990463256836,
+      999.998927116394
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_diff_1k.jpg",
+        "original_md5": "b6d5dcde10b7cd1b36d70cd33a34724a",
+        "output_sha256": "4213441aebcb72b9911f5a860e9ce74a61a8f6ce3b9c23d1f204173e7e7f6066",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bark_brown_01/bark_brown_01_nor_gl_1k.png",
+        "original_md5": "531b131bcb9f178357fa948bc06fae71",
+        "output_sha256": "b9aa54303134d7b53edded8646a556ae9a34aad580aa00f3779e99104f4b9f8b",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bark_brown_01/bark_brown_01_arm_1k.png",
+        "original_md5": "6eb9efed40129f5bf426053f2fb6b592",
+        "output_sha256": "f447cf8a7b63b375d0c8f7dc816855b47ea1db93b717eb5e38e14239c1e0869c",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "20_bark"
+  },
+  {
+    "id": "grey_roof_01",
+    "label_ru": "Кровля",
+    "title": "Grey Roof 01",
+    "source": "https://polyhaven.com/a/grey_roof_01",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      8000,
+      8000
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+        "original_md5": "f58db8b990cc7ad0405ad86d6427b923",
+        "output_sha256": "d988fc8e8dcf3d817d15d84e1cb1d9131095184c74c5f7b18b6491103489c2bd",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_roof_01/grey_roof_01_nor_gl_1k.png",
+        "original_md5": "8ae0e5848a46306cba062bd36a3aa955",
+        "output_sha256": "1eccd6cf472e463771795f6be9d9f279168958c1cdf11956eafa18617d020267",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_roof_01/grey_roof_01_arm_1k.png",
+        "original_md5": "a99ac0e99283fa8f6f25931f5d4ce16c",
+        "output_sha256": "1afdfc7a84adc5758fccdc857213ebea776eb2da51f919c8214264a4a06463db",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "21_roof"
+  },
+  {
+    "id": "denim_fabric",
+    "label_ru": "Ткань одежды",
+    "title": "Denim Fabric",
+    "source": "https://polyhaven.com/a/denim_fabric",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "dimensions_m": [
+      100.00000149011612,
+      99.99999403953552
+    ],
+    "maps": {
+      "albedo": {
+        "file": "albedo.jpg",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+        "original_md5": "3835b5e277dd99784bfe68d985da14ae",
+        "output_sha256": "d6d0254e2c90768482b0be8cfdc16e18117acc92bad00d406fd4b9be24facdec",
+        "processing": "original JPEG"
+      },
+      "normal": {
+        "file": "normal.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/denim_fabric/denim_fabric_nor_gl_1k.png",
+        "original_md5": "a69dde8ef7f9943fe3a62805b5357eb2",
+        "output_sha256": "9417b99fdf7c0c06c9034e81989964cb95e8ce10a998b2b145c6c540752c4a19",
+        "processing": "lossless WebP conversion of supplied map"
+      },
+      "orm": {
+        "file": "orm.webp",
+        "size_px": [
+          1024,
+          1024
+        ],
+        "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/denim_fabric/denim_fabric_arm_1k.png",
+        "original_md5": "957dd614b5c568322a896901d7f364e7",
+        "output_sha256": "e08e66b8bb24f8c5e9977e963f44277793bec83f74ccaf528dce14dcdb238c4f",
+        "processing": "lossless WebP conversion of supplied map"
+      }
+    },
+    "asset_folder": "22_fabric"
+  }
+]

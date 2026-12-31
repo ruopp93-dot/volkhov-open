@@ -1,0 +1,43 @@
+{
+  "category": "people",
+  "asset_type": "photoreal modeling references, not 3D meshes, UV layouts or rigged characters",
+  "generation_status": "blocked by confirmed ImageGen Plus usage limit; no new images produced",
+  "blocked_error": "HTTP 429 usage_limit_reached; returned reset timestamp 1798712032",
+  "existing_assets": [
+    {
+      "file": "00_courier_existing_portrait_reference.jpg",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "b8fe196e6f0b50d6d400c66f813c514ecab799377624aacfc68a923a1bbccd6d",
+      "provenance": "previously generated original fictional courier from existing series; reference still not a turnaround",
+      "status": "existing visual reference"
+    }
+  ],
+  "planned_assets": [
+    {
+      "file": "01_pedestrians_adults.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "pending"
+    },
+    {
+      "file": "02_pedestrians_seniors.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "pending"
+    },
+    {
+      "file": "03_pedestrians_young_workers.png",
+      "subjects": 2,
+      "views_per_subject": 3,
+      "status": "pending"
+    },
+    {
+      "file": "04_courier_turnaround.png",
+      "subjects": 1,
+      "views_per_subject": 3,
+      "status": "optional_pending"
+    }
+  ],
+  "prompts_file": "prompts.md"
+}

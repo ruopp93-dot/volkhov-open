@@ -1,0 +1,156 @@
+{
+  "asphalt_01": {
+    "dimensions_metres": [
+      2.08,
+      2.08
+    ],
+    "mobile_atlas_slot": 8
+  },
+  "road_damaged": {
+    "dimensions_metres": [
+      2.2,
+      2.2
+    ],
+    "mobile_atlas_slot": 15
+  },
+  "rectangular_paving": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": 12
+  },
+  "cobblestone_floor_01": {
+    "dimensions_metres": [
+      1.0,
+      1.0
+    ],
+    "mobile_atlas_slot": 9
+  },
+  "concrete": {
+    "dimensions_metres": [
+      4.0,
+      4.0
+    ],
+    "mobile_atlas_slot": 13
+  },
+  "terrazzo_tiles": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": null
+  },
+  "brown_floor_tiles": {
+    "dimensions_metres": [
+      1.7,
+      1.7
+    ],
+    "mobile_atlas_slot": null
+  },
+  "red_brick": {
+    "dimensions_metres": [
+      1.4,
+      1.4
+    ],
+    "mobile_atlas_slot": 0
+  },
+  "medieval_red_brick": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": 6
+  },
+  "precast_concrete_wall": {
+    "dimensions_metres": [
+      1.59,
+      1.59
+    ],
+    "mobile_atlas_slot": 2
+  },
+  "concrete_tile_facade": {
+    "dimensions_metres": [
+      2.09,
+      2.09
+    ],
+    "mobile_atlas_slot": 7
+  },
+  "grey_plaster": {
+    "dimensions_metres": [
+      1.0,
+      1.0
+    ],
+    "mobile_atlas_slot": 1
+  },
+  "rusty_metal": {
+    "dimensions_metres": [
+      1.5,
+      1.5
+    ],
+    "mobile_atlas_slot": 4
+  },
+  "painted_metal_shutter": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": null
+  },
+  "dark_wooden_planks": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": 3
+  },
+  "grass_ground": {
+    "dimensions_metres": [
+      2.51,
+      2.51
+    ],
+    "mobile_atlas_slot": 10
+  },
+  "park_dirt": {
+    "dimensions_metres": [
+      3.0,
+      3.0
+    ],
+    "mobile_atlas_slot": 14
+  },
+  "gravel": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": 11
+  },
+  "snow_01": {
+    "dimensions_metres": [
+      2.0,
+      2.0
+    ],
+    "mobile_atlas_slot": null
+  },
+  "bark_brown_01": {
+    "dimensions_metres": [
+      1.0,
+      1.0
+    ],
+    "mobile_atlas_slot": null
+  },
+  "grey_roof_01": {
+    "dimensions_metres": [
+      8.0,
+      8.0
+    ],
+    "mobile_atlas_slot": 5
+  },
+  "denim_fabric": {
+    "dimensions_metres": [
+      0.1,
+      0.1
+    ],
+    "mobile_atlas_slot": null
+  }
+}

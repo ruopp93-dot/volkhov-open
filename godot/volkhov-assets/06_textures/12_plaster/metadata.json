@@ -1,0 +1,50 @@
+{
+  "id": "grey_plaster",
+  "label_ru": "Штукатурка",
+  "title": "Grey Plaster",
+  "source": "https://polyhaven.com/a/grey_plaster",
+  "license": "CC0",
+  "authors": {
+    "Rob Tuytel": "All"
+  },
+  "dimensions_m": [
+    1000,
+    1000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_diff_1k.jpg",
+      "original_md5": "42d2ffe5338fcc0065e28076cbe15eba",
+      "output_sha256": "dcf34c5f3801cc43189f0edae3c430b602c827956e9d6ce4b89a85e53e952da9",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_plaster/grey_plaster_nor_gl_1k.png",
+      "original_md5": "4d5d05acb6bb356d6b07f7ab76f3acdc",
+      "output_sha256": "4b7bf37ecab281189d80010be9a3990bcd4fda7384afef19f87a643ac3a23e82",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/grey_plaster/grey_plaster_arm_1k.png",
+      "original_md5": "ffb15cb50bb7a0c785d8d2580a3e219b",
+      "output_sha256": "b28877e36f40690a1084519659567e7751126a9fdb36ed9b8e599871f336b7f7",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "12_plaster"
+}

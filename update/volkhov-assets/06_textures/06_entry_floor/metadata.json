@@ -1,0 +1,50 @@
+{
+  "id": "terrazzo_tiles",
+  "label_ru": "Крошка и плитка подъездов",
+  "title": "Terrazzo Tiles",
+  "source": "https://polyhaven.com/a/terrazzo_tiles",
+  "license": "CC0",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terrazzo_tiles/terrazzo_tiles_diff_1k.jpg",
+      "original_md5": "12c27a579c2ed49de854b8a86e33647b",
+      "output_sha256": "462e3e719cda0472a33152523cf5ca2fc660e1c5869348be1609ba3dca12a2ef",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_nor_gl_1k.png",
+      "original_md5": "6f15863e9728ea32210b114f1e526b6d",
+      "output_sha256": "6631703ae7550de8b36a6ff295481283f4d04762ff17cca536f883bb8f649e82",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_arm_1k.png",
+      "original_md5": "9b09bd0272cd39fd62db577f13a08ea5",
+      "output_sha256": "7ba4fbe817e3cb4d2b23c4400935496b2d3fda9ee6a41794b3df2855f1086cc5",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "06_entry_floor"
+}

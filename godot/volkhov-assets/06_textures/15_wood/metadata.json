@@ -1,0 +1,50 @@
+{
+  "id": "dark_wooden_planks",
+  "label_ru": "Деревянные доски",
+  "title": "Dark Wooden Planks",
+  "source": "https://polyhaven.com/a/dark_wooden_planks",
+  "license": "CC0",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions_m": [
+    2000,
+    2000
+  ],
+  "maps": {
+    "albedo": {
+      "file": "albedo.jpg",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wooden_planks/dark_wooden_planks_diff_1k.jpg",
+      "original_md5": "7ec8fe3e0b84289a4add3b10a54090bb",
+      "output_sha256": "e8216baa6b2d701b5523fcb904d45570acf7b96d160ef815e96e2dbfa82bdd9b",
+      "processing": "original JPEG"
+    },
+    "normal": {
+      "file": "normal.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/dark_wooden_planks/dark_wooden_planks_nor_gl_1k.png",
+      "original_md5": "0bd4333ee358538a25639c379a148cec",
+      "output_sha256": "d1d63096b0e57afc11c27136a957e189da6f3a50d5ea91b3a63f5f1f0e03a6c0",
+      "processing": "lossless WebP conversion of supplied map"
+    },
+    "orm": {
+      "file": "orm.webp",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "original_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/dark_wooden_planks/dark_wooden_planks_arm_1k.png",
+      "original_md5": "5554e095a6b65e7d7153a5e2bb5cdf19",
+      "output_sha256": "63bfbce5d3a82828210fc2a7bfc0770f686e875bc0fe45ca453197cabb1ccc6f",
+      "processing": "lossless WebP conversion of supplied map"
+    }
+  },
+  "asset_folder": "15_wood"
+}

@@ -1,0 +1,52 @@
+Великий Новгород • V2
+© OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright
+https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/novgorod_oblast-latest.osm.pbf
+Производные базы адресов, геометрии, координат и путей OSM — ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Contains modified Copernicus DEM data. GLO-30 N58 E031.
+© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018
+provided under COPERNICUS by the European Union and ESA, all rights reserved.
+City3D — https://github.com/ildargiv/city3d-skill (MIT, ildargiv).
+PBR — Poly Haven, CC0 https://polyhaven.com/license
+Сетка памятников и деталей построена процедурно по контурам и точкам, без сторонних сканов. Масштаб в метрах. Архитектурные детали, оттенки и размеры приблизительны.
+В Blender объекты Preview_* показывают только выборку деталей у Кремля и вокзала. В Godot эти детали загружаются отдельно. Для экспорта из Blender отключите Preview_*, чтобы не дублировать их в игре.
+
+MIT License
+
+Copyright (c) 2026 ildargiv
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+﻿Материал,Создатели,URL,Лицензия,Формат,В GLB
+asphalt_02,Rob Tuytel,https://polyhaven.com/a/asphalt_02,CC0,"JPG 1K color, normal GL, ORM, height",да
+bark_brown_01,Rob Tuytel,https://polyhaven.com/a/bark_brown_01,CC0,"JPG 1K color, normal GL, ORM, height",нет
+brick_pavement_02,Charlotte Baglioni,https://polyhaven.com/a/brick_pavement_02,CC0,"JPG 1K color, normal GL, ORM, height",да
+brick_wall_001,"Rob Tuytel, Dimitrios Savva",https://polyhaven.com/a/brick_wall_001,CC0,"JPG 1K color, normal GL, ORM, height",да
+castle_brick_02_red,Rob Tuytel,https://polyhaven.com/a/castle_brick_02_red,CC0,"JPG 1K color, normal GL, ORM, height",да
+clay_roof_tiles,Amal Kumar,https://polyhaven.com/a/clay_roof_tiles,CC0,"JPG 1K color, normal GL, ORM, height",да
+clean_asphalt,Dimitrios Savva,https://polyhaven.com/a/clean_asphalt,CC0,"JPG 1K color, normal GL, ORM, height",да
+cobblestone_floor_02,Rob Tuytel,https://polyhaven.com/a/cobblestone_floor_02,CC0,"JPG 1K color, normal GL, ORM, height",нет
+concrete_floor,eye-candy.xyz,https://polyhaven.com/a/concrete_floor,CC0,"JPG 1K color, normal GL, ORM, height",да
+grass_ground,Charlotte Baglioni,https://polyhaven.com/a/grass_ground,CC0,"JPG 1K color, normal GL, ORM, height",да
+gravel_ground_01,Rob Tuytel,https://polyhaven.com/a/gravel_ground_01,CC0,"JPG 1K color, normal GL, ORM, height",да
+grey_plaster,Rob Tuytel,https://polyhaven.com/a/grey_plaster,CC0,"JPG 1K color, normal GL, ORM, height",да
+rusty_corrugated_iron,Charlotte Baglioni,https://polyhaven.com/a/rusty_corrugated_iron,CC0,"JPG 1K color, normal GL, ORM, height",да
+sandy_gravel,Charlotte Baglioni,https://polyhaven.com/a/sandy_gravel,CC0,"JPG 1K color, normal GL, ORM, height",нет
+white_plaster_02,Rob Tuytel,https://polyhaven.com/a/white_plaster_02,CC0,"JPG 1K color, normal GL, ORM, height",да
+wood_plank_wall,Dimitrios Savva,https://polyhaven.com/a/wood_plank_wall,CC0,"JPG 1K color, normal GL, ORM, height",да
